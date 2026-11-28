@@ -1,11 +1,14 @@
 numero=092
 pedido=2026-11-28
-status=agendado
+status=entregue
 tema=Homem faz casa, mulher faz lar (árvore de Natal que a esposa montou; mulher sábia edifica o lar) - 2ª variação do 091 - modelo Minimalista
 modelo=minimalista
 video=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v092/092_Homem_Faz_Casa_Mulher_Faz_Lar.mp4
 som=tratado (receita v3): original -26,2 LUFS, abafado (2k/3k -26/-34 dB vs 400 Hz) -> -14,6 LUFS, pico -1,8 dBFS, agudos 2k/3k -10/-13 dB; 8 puf atenuados depois da normalização
 visual=legenda branca Carlito 62 na faixa de cima (y 570, rosto baixo e grande) com palavras-chave turquesa; título 2 linhas acima da cabeça (y 330) de 0 a 3,4 s; cortes: repetição "já tem" e 2 pausas longas
 agenda=CANCELADA a quarta 02/12 no Acelerador. César (áudio 866, 28/11 19h28): postar AGORA no KARAM, aproveitando o hype de lá
-agendado=2026-11-28 19:34 no KARAM (Instagram e YouTube do Karam) | postador direto, fila/k866.resultado.json (#karamcesar)
+agendado=2026-11-28 19:34 no KARAM (Instagram e YouTube do Karam) | postador direto, fila/k866.resultado.json (#karamcesar) -> SEGURADO 19:31 (áudio 870, início parecido demais com o K016)
+v2=28/11 ~20h (áudio 876 "faz aí"): nova ordem gancho (0-10) | óleo santo (211-236) | 250/125/60 + coração (167-210) | esposa (90-166) | fim (237-310); saiu 11-89 (vasinho, pisca-pisca, caixa); 70,1 s; -14,1 LUFS, pico -1,4 dB; legenda "A minha esposa", "ela edifica o lar"
+video_v2=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v092/092_Homem_Faz_Casa_Mulher_Faz_Lar_v2.mp4
+aguardando=OK do César na v2 e horário no Karam (não postado)
 origem=Telegram msg 837/838 (pedido a837)
