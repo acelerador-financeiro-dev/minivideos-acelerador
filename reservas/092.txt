@@ -1,6 +1,10 @@
 numero=092
 pedido=2026-11-28
-status=editando
-tema=(em edição) vídeo do Telegram msg 837 - modelo Minimalista
+status=entregue
+tema=Homem faz casa, mulher faz lar (árvore de Natal que a esposa montou; mulher sábia edifica o lar) - 2ª variação do 091 - modelo Minimalista
 modelo=minimalista
+video=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v092/092_Homem_Faz_Casa_Mulher_Faz_Lar.mp4
+som=tratado (receita v3): original -26,2 LUFS, abafado (2k/3k -26/-34 dB vs 400 Hz) -> -14,6 LUFS, pico -1,8 dBFS, agudos 2k/3k -10/-13 dB; 8 puf atenuados depois da normalização
+visual=legenda branca Carlito 62 na faixa de cima (y 570, rosto baixo e grande) com palavras-chave turquesa; título 2 linhas acima da cabeça (y 330) de 0 a 3,4 s; cortes: repetição "já tem" e 2 pausas longas
+agenda=provisória qua 02/12 18:30 (NÃO agendado); César pediu para confirmar com ele na quarta de manhã
 origem=Telegram msg 837/838 (pedido a837)
