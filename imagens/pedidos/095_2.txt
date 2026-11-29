@@ -1,0 +1,12 @@
+louca_suja	dirty dishes
+quarto_bagunca	messy bedroom clothes floor
+roupas_bagunca	pile of clothes mess
+casa_desarrumada	untidy messy house clutter
+lixo_casa	mess clutter junk room
+contas_pagar	bills to pay paper
+almoco_tela	eating food smartphone table
+mulher_celular_mesa	woman phone dinner plate
+banheiro	bathroom toilet interior
+cama_arrumada	neat made bed bedroom
+casa_aconchegante	cozy home living room plants
+paz_casa	man reading book home peaceful
