@@ -1,0 +1,5 @@
+numero=095
+pedido=2026-11-29
+status=editando
+tema=amigo oculto (a definir pela fala)
+origem=Telegram msg 929/930 (pedido a929)
