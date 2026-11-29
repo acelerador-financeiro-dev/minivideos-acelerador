@@ -1,5 +1,6 @@
 numero=095
 pedido=2026-11-29
 status=editando
-tema=amigo oculto (a definir pela fala)
-origem=Telegram msg 929/930 (pedido a929)
+tema=Perdedor x Vencedor: 10 segundos na cozinha e eu sei se você vai vencer (reciclado B-casa-1; casa bagunçada x arrumada, celular, casa é lar) - modelo Imagens
+origem=Telegram msg 929 (pedido a929)
+modelo=imagens
