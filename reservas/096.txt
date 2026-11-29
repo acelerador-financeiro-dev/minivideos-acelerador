@@ -1,6 +1,6 @@
 numero=096
 pedido=2026-11-29
-status=editando
+status=entregue
 tema=Mulher que só cobra o marido cava a pobreza dos dois (Provérbios 21:9; a sábia é sócia da prosperidade; 2ª gravação do tema do 094) - modelo Minimalista com legenda
 origem=Telegram msg 930 (pedido a929)
 modelo=minimalista
