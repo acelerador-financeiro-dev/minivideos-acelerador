@@ -1,5 +1,6 @@
 numero=093
 pedido=2026-11-29
-status=editando
-tema=Natal: gastança com amigo oculto/presentes (a definir pela fala)
+status=entregue
+tema=Amigo oculto e presente de Natal pra quem tá devendo é desnecessário (casa de 4 x R$ 100 = R$ 400; 2 amigos ocultos = R$ 800; praia; parcela até o meio do ano) - modelo Imagens com cards da conta
 origem=Telegram msg 921 (pedido a920)
+modelo=imagens
