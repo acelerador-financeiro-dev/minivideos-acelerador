@@ -1,0 +1,6 @@
+numero=097
+pedido=2026-11-29
+status=editando
+tema=React das bets (2 janelas + prints de notícia)
+modelo=reacao
+origem=Telegram msg 1032/1033/1034 (pedido a1032)
