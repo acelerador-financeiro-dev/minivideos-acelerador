@@ -1,0 +1,25 @@
+cozinha_suja	messy dirty kitchen dishes piled
+cozinha_limpa	clean organized bright kitchen
+casa_pequena	small cozy tidy apartment interior
+casa_simples	simple clean modest living room
+organizado	neatly organized shelves drawers
+roupa_cadeira	clothes piled on chair messy bedroom
+pia_suja	dirty dishes in kitchen sink
+geladeira_contas	bills papers on refrigerator door
+bagunca	messy cluttered living room
+mansao	luxury mansion house exterior pool
+mansao_bagunca	messy luxury bedroom clutter
+kitnet	small clean studio apartment
+almoco_celular	man eating lunch looking at smartphone
+celular_banheiro	man using smartphone sitting bathroom
+sobrecarregado	overwhelmed busy man many tasks
+estressado	stressed man head in hands home
+sala_paz	peaceful bright living room sunlight
+relaxado	man relaxing calm sofa home
+ideia	man having idea lightbulb
+caos	hoarder room chaos clutter
+pia_limpa	clean empty kitchen sink
+travado	frustrated man stuck thinking
+vencedor	confident successful man smiling
+perdedor	sad tired man sitting messy room
+comentario	smartphone social media comments
