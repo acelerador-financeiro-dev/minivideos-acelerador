@@ -1,5 +1,6 @@
 numero=094
 pedido=2026-11-29
-status=editando
-tema=(a definir pela fala)
+status=entregue
+tema=Mulher que briga todo dia trava o dinheiro da casa (Provérbios 21:9, melhor um barracão que casa com mulher briguenta; a sábia é sócia da prosperidade do marido) - modelo Minimalista com legenda
 origem=Telegram msg 920 (pedido a920)
+modelo=minimalista

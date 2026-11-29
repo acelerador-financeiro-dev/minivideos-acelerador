@@ -1,6 +1,7 @@
 numero=093
 pedido=2026-11-29
-status=entregue
+status=postado
 tema=Amigo oculto e presente de Natal pra quem tá devendo é desnecessário (casa de 4 x R$ 100 = R$ 400; 2 amigos ocultos = R$ 800; praia; parcela até o meio do ano) - modelo Imagens com cards da conta
 origem=Telegram msg 921 (pedido a920)
 modelo=imagens
+agendado=2026-11-29T13:47 (saiu 13:52) | postador direto (fila/a920-093.resultado.json) | IG https://www.instagram.com/reel/DgVTV_jBOYw/ | YT https://www.youtube.com/shorts/hB9Y5FllYUo
