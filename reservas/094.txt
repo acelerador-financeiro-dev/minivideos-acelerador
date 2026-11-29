@@ -1,0 +1,5 @@
+numero=094
+pedido=2026-11-29
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 920 (pedido a920)
