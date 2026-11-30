@@ -6,3 +6,5 @@ modelo=reacao
 origem=Telegram msg 1032/1034 (pedido a1032)
 video=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v097/097_Aposta_Nao_E_Grana_Extra.mp4
 agendado=2026-11-30T18:00 | postador direto (pedido a1115)
+agenda_atual=2026-12-01T18:00 (agenda.json)
+som=refeito 30/11 (pedido a1149, msg 1149/1151): voz do César limpa de puf, agudo recuperado, -14,8 LUFS; trecho Podpah só sem sub-grave; mesmo link

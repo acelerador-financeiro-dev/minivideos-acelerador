@@ -4,3 +4,4 @@ status=entregue
 tema=Trabuco quer subir a idade da aposentadoria (tendência, prints de notícia)
 modelo=imagens
 origem=Telegram msg 1033/1034 (pedido a1032; fechamento a098r)
+som=refeito 30/11 (pedido a1149, msg 1149/1151): puf tirados, agudo recuperado, -14,9 LUFS; mesmo link (agenda 30/11 18h)
