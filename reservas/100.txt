@@ -1,6 +1,8 @@
 numero=100
 pedido=2026-11-30
-status=editando
-tema=react (msg 1207, a confirmar pela fala)
+status=aguardando trecho
+tema=React casal @casalgcm (marido quita dívida da esposa) / dinheiro separado no casamento não funciona
 modelo=reacao
 origem=Telegram msg 1207 (pedido a1206; instruções 1208/1211)
+som=mesma cadeia do 099. -14,4 LUFS, pico -1,3; 3 kHz vs 400 Hz -29 -> -15 dB; fala/ruído 3 kHz 10,7 -> 17,1 dB.
+falta=trecho do casal (https://www.instagram.com/reel/De_r1DOq8bp/), no máximo 25 s (ordem do César: vídeo total < 3 min) -> montar com montar-react.py e /root/videos/edicao/100/montar.json

@@ -1,6 +1,8 @@
 numero=099
 pedido=2026-11-30
-status=editando
-tema=react (msg 1206, a confirmar pela fala)
+status=aguardando trecho
+tema=React Lula "não tiro um centavo dos pobres" / o terceiro brasileiro que ele não citou
 modelo=reacao
 origem=Telegram msg 1206 (pedido a1206; instruções 1208/1211)
+som=canal 1 -> limpeza Wiener (piso -20) -> EQ lapela suave (3,2k +8) + de-esser + compressão 2:1 -> 2ª limpeza (-12) -> de-plosiva -> corte <85 Hz -> ganho linear + limitador. -14,3 LUFS, pico -1,3; 3 kHz vs 400 Hz -28 -> -15 dB; fala/ruído 3 kHz 14,5 -> 18,1 dB; fala transcrita 96% igual ao bruto.
+falta=trecho do Lula (https://www.youtube.com/watch?v=HcMpIc_yQL8) -> montar com montar-react.py e /root/videos/edicao/099/montar.json
