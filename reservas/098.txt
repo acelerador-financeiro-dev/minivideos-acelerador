@@ -1,6 +1,6 @@
 numero=098
 pedido=2026-11-29
-status=editando
+status=entregue
 tema=Trabuco quer subir a idade da aposentadoria (tendência, prints de notícia)
 modelo=imagens
-origem=Telegram msg 1033/1034 (pedido a1032)
+origem=Telegram msg 1033/1034 (pedido a1032; fechamento a098r)
