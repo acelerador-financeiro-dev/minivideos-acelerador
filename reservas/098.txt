@@ -5,3 +5,4 @@ tema=Trabuco quer subir a idade da aposentadoria (tendência, prints de notícia
 modelo=imagens
 origem=Telegram msg 1033/1034 (pedido a1032; fechamento a098r)
 som=refeito 30/11 (pedido a1149, msg 1149/1151): puf tirados, agudo recuperado, -14,9 LUFS; mesmo link (agenda 30/11 18h)
+som_final=30/11 00h40 BRT (pedido a1163, msg 1163 "faz com a skill"): skill edicao-audio (canal 1, afftdn, EQ v2 da lapela, de-esser, compressão), de-plosiva + janela nos puf, corte íngreme abaixo de 85 Hz; -14,1 LUFS, pico -1,3; sub-grave nos puf -54 dB (bruto -28); prévia msg 1174. É ESTA a versão da release; não sobrescrever.
