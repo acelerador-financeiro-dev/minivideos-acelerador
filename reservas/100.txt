@@ -1,0 +1,6 @@
+numero=100
+pedido=2026-11-30
+status=editando
+tema=react (msg 1207, a confirmar pela fala)
+modelo=reacao
+origem=Telegram msg 1207 (pedido a1206; instruções 1208/1211)
