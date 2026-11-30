@@ -1,7 +1,12 @@
 numero=K018
 perfil=@karam.cesar
 pedido=2026-11-29
-status=editando
+status=entregue
 modelo=minimalista
 tema=Quem esconde a senha do celular já tá escondendo outra coisa (reflexivo casamento), Minimalista: título 3 s + legenda leve
 origem=Telegram msg 330 (pedido k330)
+arquivo=K018_Quem_Esconde_A_Senha.mp4 (1080x1920, 30 fps, 89,3 s, 137 MB), cortes só nas pausas > 0,45 s, sem zoom, nenhuma fala cortada
+visual=título 2 linhas y 280-505 de 0 a 3 s (Anton 84); legenda Carlito 62 no peito (y 1440, desce com o queixo até 1560 quando ele se inclina); palavras-chave turquesa
+som=bruto -28,6 LUFS, abafado (2 kHz -26, 3 kHz -33 dB vs 400 Hz); somv3 (limpeza espectral + EQ de presença + de-esser + compressão); final -14,2 LUFS, pico -1,5 dB, 2 kHz -11, 3 kHz -12,5 dB; 11 estalos de grave atenuados depois da normalização
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK018/K018_Quem_Esconde_A_Senha.mp4
+agendado=2026-11-30T07:00 | postador direto (Instagram Reel de teste + YouTube Shorts do Karam)
