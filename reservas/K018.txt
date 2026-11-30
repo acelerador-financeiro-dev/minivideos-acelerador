@@ -1,0 +1,7 @@
+numero=K018
+perfil=@karam.cesar
+pedido=2026-11-29
+status=editando
+modelo=minimalista
+tema=Quem esconde a senha do celular já tá escondendo outra coisa (reflexivo casamento), Minimalista: título 3 s + legenda leve
+origem=Telegram msg 330 (pedido k330)
