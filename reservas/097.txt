@@ -1,7 +1,8 @@
 numero=097
 pedido=2026-11-29
-status=entregue
+status=agendado
 tema=React das bets (2 janelas: trecho do Podpah/Blaze em cima, César parado embaixo; depois César com legenda)
 modelo=reacao
 origem=Telegram msg 1032/1034 (pedido a1032)
 video=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v097/097_Aposta_Nao_E_Grana_Extra.mp4
+agendado=2026-11-30T18:00 | postador direto (pedido a1115)
