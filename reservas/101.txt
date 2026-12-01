@@ -1,0 +1,5 @@
+numero=101
+pedido=2026-12-01
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 1288 (pedido a1288)
