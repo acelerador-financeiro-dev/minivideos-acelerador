@@ -1,6 +1,7 @@
 numero=102
 pedido=2026-12-01
-status=editando
-tema=react mãe cobra juros da filha (2ª versão)
+status=aguardando trecho
+tema=React mãe com a Coca-Cola: "Mãe boazinha deixa o filho pobre" (Provérbios 29:17; quem tem dó de filho pequeno sustenta filho grande)
 origem=Telegram msg 1332 (áudio 1335)
 modelo=reacao
+quando=2026-12-06 18:00 (domingo, pedido do César: longe do 101, que é parecido)
