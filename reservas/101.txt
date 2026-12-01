@@ -1,5 +1,8 @@
 numero=101
 pedido=2026-12-01
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 1288 (pedido a1288)
+status=aguardando trecho
+tema=React mãe cobra juros da filha pelo lanche / Provérbios 22:6-7, a mãe cobra juros pra ensinar, o banco pra ganhar
+modelo=reacao
+origem=Telegram msg 1288 (pedido a1288; roteiro em /root/conteudo/roteiros/react-mae-cobra-lanche-filha-20261130.md)
+som=cadeia do 099/100. -14,3 LUFS, pico -1,5; 3 kHz vs 400 Hz -29,6 -> -13,3 dB; fala/ruído 3 kHz 10,5 -> 17,0 dB; sincronia 0 ms.
+falta=trecho do vídeo da mãe e da filha (roda no Reel https://www.instagram.com/reel/DYAMwyVABu6/; achar o original da mãe; sem a Doutora Elisiane na tela) -> montar com montar-react.py e /root/videos/edicao/101/montar.json
