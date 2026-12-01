@@ -1,0 +1,6 @@
+numero=107
+pedido=2026-12-01
+status=editando
+tema=Vídeo com a Mariana (Motion com fotos, igual à referência)
+origem=Telegram msg 1450 (áudio 1451)
+modelo=motion
