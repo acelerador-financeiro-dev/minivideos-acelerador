@@ -1,0 +1,6 @@
+numero=K021
+perfil=@karam.cesar
+pedido=2026-12-01
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 431 (pedido k431)
