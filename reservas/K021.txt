@@ -1,6 +1,7 @@
 numero=K021
 perfil=@karam.cesar
 pedido=2026-12-01
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 431 (pedido k431)
+status=aguardando_trecho
+modelo=minimalista
+tema=React "40 vídeos em 3 dias" (reel https://www.instagram.com/reel/DfzdZ2xxSXi/, corte A da Central), Minimalista com legenda e frase de abertura, formato de 3 janelas; continuação do K020
+origem=Telegram msg 431 (pedido k431; instrução "Mais um! Edite Skill minimalista também", msg 421)
