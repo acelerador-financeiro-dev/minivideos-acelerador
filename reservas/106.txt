@@ -1,0 +1,6 @@
+numero=106
+pedido=2026-12-01
+status=editando
+tema=React notícia: plano de saúde vai aumentar (inflação)
+modelo=imagens
+origem=Telegram msg 1394 (pedido a1394, instrução áudio 1395)
