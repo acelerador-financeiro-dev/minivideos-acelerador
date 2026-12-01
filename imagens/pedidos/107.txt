@@ -1,0 +1,18 @@
+celular	new smartphone in hand
+maquininha	credit card payment terminal
+usando_celular	woman using smartphone sofa
+roupas	clothing store shopping rack
+sacolas	woman shopping bags clothes
+milhas	airplane wing window flight
+gasolina	gas station fuel pump car
+viagem	family airport luggage travel
+mala	suitcase beach vacation
+supermercado	supermarket shopping cart groceries
+jantar	family dinner table
+leite	milk cartons supermarket shelf
+crianca_leite	child drinking glass of milk
+eletro	refrigerator appliance store
+lavadora	washing machine laundry home
+orcamento	couple budget calculator bills
+planejar	couple planning finances laptop
+investir	investment coins growth chart
