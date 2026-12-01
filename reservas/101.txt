@@ -1,8 +1,9 @@
 numero=101
 pedido=2026-12-01
-status=aguardando trecho
+status=agendado
 tema=React mãe cobra juros da filha pelo lanche / Provérbios 22:6-7, a mãe cobra juros pra ensinar, o banco pra ganhar
 modelo=reacao
 origem=Telegram msg 1288 (pedido a1288; roteiro em /root/conteudo/roteiros/react-mae-cobra-lanche-filha-20261130.md)
-som=cadeia do 099/100. -14,3 LUFS, pico -1,5; 3 kHz vs 400 Hz -29,6 -> -13,3 dB; fala/ruído 3 kHz 10,5 -> 17,0 dB; sincronia 0 ms.
-falta=trecho do vídeo da mãe e da filha (roda no Reel https://www.instagram.com/reel/DYAMwyVABu6/; achar o original da mãe; sem a Doutora Elisiane na tela) -> montar com montar-react.py e /root/videos/edicao/101/montar.json
+som=cadeia do 099/100. Final montado: -14,2 LUFS, pico -1,3 dBFS.
+trecho=Reel da Doutora Elisiane (Algrow, elisiane-full.mp4): só o quadro de baixo (mãe e filha) e só o áudio delas, 4 partes (1,5-6,15 / 18,95-23,6 / 38,45-56,2 / 77,45-80,35 s), 1,25x no react; transcrição conferida sem fala da Elisiane
+agendado=2026-12-04 18:00 | postador direto (agenda_direta a1288)
