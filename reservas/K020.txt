@@ -1,0 +1,7 @@
+numero=K020
+perfil=@karam.cesar
+pedido=2026-12-01
+status=editando
+modelo=minimalista
+tema=React no cara que faz 28 vídeos por dia (isca do Karam, 16h30), Minimalista: frase marcante + legenda, trecho dele acelerado, até 2:59
+origem=Telegram msg 407 (pedido k407, áudios 408 e 409)
