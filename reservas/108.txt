@@ -1,6 +1,12 @@
 numero=108
 pedido=2026-12-01
-status=editando
-tema=(a definir pela fala) - reflexivo em modelo Imagens, pedido para 02/12 11h
+status=agendado
+tema=Reflexivo/opinião: Deus não é fiador do seu cartão (milagre no domingo, cartão na segunda; Lucas 14:28 sentar e calcular; Deus proveu o pão, não paga juro da pressa)
 modelo=imagens
 origem=Telegram msg 1459 (pedido a1459, áudio 1462; 1460 é o mesmo arquivo)
+arquivo=108_Deus_Nao_E_Fiador.mp4 (1080x1920, 30 fps, 97,1 s, 145 MB); cortes de tropeço (né, não... / né?)
+visual=janela de imagens 604x340 (y 160-500) acima do cabelo, 53 trocas com whoosh, frase de abertura 0-6 s "DEUS NÃO É FIADOR / DO SEU CARTÃO", legenda karaokê no peito
+som=bruto abafado (3 kHz -41 dB vs 400 Hz); DeepFilterNet + EQ da lapela + de-esser + compressão; 3 kHz -19 dB; pausas 26 dB abaixo da fala; atraso 34 ms corrigido; 16 puf atenuados; final -14,4 LUFS, pico -1,3 dB
+legenda=repl "dia do povo" -> "dinheiro do povo" (confirmar com o César)
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v108/108_Deus_Nao_E_Fiador.mp4
+agenda=2026-12-02 11:00 (pedido do César no áudio 1462, exceção: no lugar da tendência)
