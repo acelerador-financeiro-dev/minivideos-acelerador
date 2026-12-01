@@ -1,0 +1,6 @@
+numero=104
+pedido=2026-12-01
+status=editando
+tema=Reflexivo 07h (a definir pela fala)
+modelo=minimalista
+origem=Telegram msg 1375+1376 (pedido a1375)
