@@ -1,5 +1,9 @@
 numero=103
 pedido=2026-12-01
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 1359
+status=agendado
+tema=React mãe que cobra a filha (mesmo trecho do 101, ângulo novo): "Todo caloteiro começou devendo pra mãe" / Salmo 37:21 e Provérbios 22:6
+modelo=reacao
+origem=Telegram msg 1359 (pedido a1359; roteiro /root/conteudo/roteiros/caloteiro-20261201/)
+som=cadeia da rodada anterior (som103.py) + loudnorm final: pico de -0,3 corrigido; checklist sem erro nem alerta
+trecho=o mesmo do 101 (trecho-101-mae-lanche.mp4, 0-29,9 s, 1,25x)
+agendado=2026-12-08 18:00 | postador direto (agenda_direta a1359); longe do 101 (04/12) e do 102 (06/12), que são do mesmo tema
