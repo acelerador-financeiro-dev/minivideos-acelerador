@@ -1,0 +1,6 @@
+numero=108
+pedido=2026-12-01
+status=editando
+tema=(a definir pela fala) - reflexivo em modelo Imagens, pedido para 02/12 11h
+modelo=imagens
+origem=Telegram msg 1459 (pedido a1459, áudio 1462; 1460 é o mesmo arquivo)
