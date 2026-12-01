@@ -1,0 +1,7 @@
+numero=K019
+perfil=@karam.cesar
+pedido=2026-12-01
+status=editando
+modelo=minimalista
+tema=Reflexivo do dia do Karam (dinheiro no relacionamento), Minimalista: título 3 s + legenda leve, corte do pré-CTA pedido pelo César
+origem=Telegram msg 383 (pedido k383, áudio 385, imagem 384)
