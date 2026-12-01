@@ -1,7 +1,12 @@
 numero=K019
 perfil=@karam.cesar
 pedido=2026-12-01
-status=editando
+status=postando
 modelo=minimalista
-tema=Reflexivo do dia do Karam (dinheiro no relacionamento), Minimalista: título 3 s + legenda leve, corte do pré-CTA pedido pelo César
+tema=Dinheiro é a maior prova de amor (reflexivo do dia do Karam), Minimalista: título 3 s + legenda leve, corte do pré-CTA pedido pelo César
 origem=Telegram msg 383 (pedido k383, áudio 385, imagem 384)
+arquivo=K019_Dinheiro_Prova_De_Amor.mp4 (1080x1920, 30 fps, 97,2 s, 133 MB), cortes só nas pausas > 0,45 s + tropeço "dinheiro e" + trecho pedido (de "Amor é quem coloca a mão no bolso" até "quer ajudar e não consegue"), sem zoom
+visual=título 2 linhas y 265-475 de 0 a 3 s (Anton 80); legenda Carlito 62 fixa no peito (y 1440); palavras-chave turquesa
+som=bruto -24,4 LUFS, abafado (2 kHz -21, 3 kHz -25 dB vs 400 Hz), piso -39; DeepFilterNet + EQ da lapela com folga + asubcut + de-esser + compressão + ganho fixo e limitador; final -14,5 LUFS, pico -1,7 dB, 2 kHz -11,7, 3 kHz -12,9, piso -58 antes do ganho; 15 pufs atenuados; atraso de 30 ms corrigido; transcrição de volta conferida
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK019/K019_Dinheiro_Prova_De_Amor.mp4
+agendado=2026-12-01T12:01 | postador direto (Instagram + YouTube Shorts do Karam), pedido "postar agora" do César
