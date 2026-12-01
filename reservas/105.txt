@@ -1,0 +1,6 @@
+numero=105
+pedido=2026-12-01
+status=editando
+tema=Reflexivo 07h: A maior prova de amor é o dinheiro (2º vídeo do pedido)
+modelo=minimalista
+origem=Telegram msg 1376 (pedido a1375)
