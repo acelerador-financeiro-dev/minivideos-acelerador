@@ -1,6 +1,10 @@
 numero=106
 pedido=2026-12-01
-status=editando
-tema=React notícia: plano de saúde vai aumentar (inflação)
+status=aguardando-print
+tema=React notícia: plano de saúde vira o item de maior peso no IPCA (passa a gasolina) + 3 dicas (portabilidade, reajuste ANS 5,11%, coparticipação)
 modelo=imagens
 origem=Telegram msg 1394 (pedido a1394, instrução áudio 1395)
+visual=manchete real grande acima do cabelo de 0 a ~8,1 s (caixa 900x440, x 90-990, y 150-590), depois janela de imagens 700x430 (y 160-590), 39 trocas, 6 cards; legenda karaokê no peito (y 1460+)
+som=bruto abafado (3 kHz -33 dB vs 400 Hz, pausas só 15 dB abaixo da fala); DeepFilterNet + EQ da lapela + de-esser + compressão de pico; final -14,3 LUFS, pico -1,3 dB, 3 kHz -17 dB, pausas 23 dB abaixo da fala; atraso de 30 ms corrigido; 18 puf atenuados (grave 8-11 dB menor)
+falta=print real da manchete (Chrome negado ao editor); ver /root/videos/edicao/106/FALTA-PRINT.md
+agenda=2026-12-02 18:00 (react; combinado no a1389; o PV "Olha sua cama" de 02/12 18h vai para a próxima faixa livre 07h/18h)
