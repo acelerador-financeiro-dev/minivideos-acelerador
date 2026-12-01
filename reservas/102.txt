@@ -1,0 +1,6 @@
+numero=102
+pedido=2026-12-01
+status=editando
+tema=react mãe cobra juros da filha (2ª versão)
+origem=Telegram msg 1332 (áudio 1335)
+modelo=reacao
