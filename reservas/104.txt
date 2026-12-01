@@ -1,6 +1,11 @@
 numero=104
 pedido=2026-12-01
-status=editando
-tema=Reflexivo 07h (a definir pela fala)
+status=agendado
+tema=Reflexivo: Quer saber quem te ama de verdade? Fica sem dinheiro (Provérbios 17:17)
 modelo=minimalista
-origem=Telegram msg 1375+1376 (pedido a1375)
+origem=Telegram msg 1375 (pedido a1375, texto da msg 1376: reflexivo 7h, fim da fila, Minimalista)
+arquivo=104_Quem_Te_Ama_De_Verdade.mp4 (1080x1920, 30 fps, 87,8 s, 114 MB), cortes só nas pausas > 0,45 s, sem zoom
+visual=título 2 linhas y 262-442 de 0 a 3 s (Anton 70), acima do cabelo; legenda Carlito 62 fixa no peito (y 1440), palavras-chave turquesa
+som=bruto abafado (2 kHz -20, 3 kHz -24 dB vs 400 Hz); DeepFilterNet + EQ da lapela + de-esser + compressão; final -14,4 LUFS, pico -1,7 dB, 2 kHz -9, 3 kHz -12; atraso de 30 ms corrigido; 13 puf atenuados; alertas do conferidor (8,5/32,9/57,9/60,8 s) medidos com grave abaixo do original
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v104/104_Quem_Te_Ama_De_Verdade.mp4
+agendado=2026-12-06 07:00 | postador direto (agenda_direta a1375)

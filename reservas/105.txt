@@ -1,6 +1,12 @@
 numero=105
 pedido=2026-12-01
-status=editando
-tema=Reflexivo 07h: A maior prova de amor é o dinheiro (2º vídeo do pedido)
+status=editado
+tema=Reflexivo: A maior prova de amor é o dinheiro (Mateus 6:21; 1 Timóteo 6:10); mesmo texto do K019 (Karam), outra gravação
 modelo=minimalista
-origem=Telegram msg 1376 (pedido a1375)
+origem=Telegram msg 1376 (pedido a1375, texto: reflexivo 7h, fim da fila, Minimalista)
+arquivo=105_Maior_Prova_De_Amor.mp4 (1080x1920, 30 fps, 135,2 s, 157 MB, CRF 19 porque o CRF 17 deu 207 MB), cortes só nas pausas > 0,45 s + repetição "o amor ao dinheiro é raiz do mal" + tropeço "te", sem zoom
+visual=frase de abertura 2 linhas NO PEITO y 1345-1547 de 0 a 3 s (rosto alto: cabelo em y~265, regra do 083), legenda escondida enquanto a frase aparece; legenda Carlito 62 fixa no peito (y 1440), palavras-chave turquesa
+som=bruto abafado (2 kHz -21, 3 kHz -26 dB vs 400 Hz); DeepFilterNet + EQ da lapela + de-esser + compressão; atraso de 30 ms corrigido; 20 puf atenuados; final -14,0 LUFS, pico -1,4 dB
+conferencia=REPROVADA por falso positivo: conferir-edicao.py só procura a frase de abertura acima de y 1100; AVISAR_FORCAR bloqueado no acesso do editor. Prévia não saiu.
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v105/105_Maior_Prova_De_Amor.mp4
+agenda=prevista 2026-12-07 07:00, NÃO agendado (esperando a prévia ser liberada)
