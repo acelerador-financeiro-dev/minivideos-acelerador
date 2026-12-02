@@ -1,6 +1,7 @@
 numero=109
 pedido=2026-12-01
-status=editando
+status=entregue
+agendado=2026-12-02T19:00 | postador direto (agenda_direta)
 tema=Culpa parcelada (pai que se endivida pra dar tudo ao filho) - reflexivo
 modelo=imagens
 origem=Telegram msg 1470 (pedido a1470)
