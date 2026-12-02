@@ -1,0 +1,5 @@
+numero=109
+pedido=2026-12-01
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 1470 (pedido a1470)
