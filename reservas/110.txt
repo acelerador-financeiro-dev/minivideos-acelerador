@@ -1,0 +1,6 @@
+numero=110
+pedido=2026-12-05
+status=editando
+tema=(a definir) vídeo 1 de 5 do pedido a1701
+modelo=minimalista
+origem=Telegram msg 1701 (pedido a1701)

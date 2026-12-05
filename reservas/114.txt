@@ -1,0 +1,6 @@
+numero=114
+pedido=2026-12-05
+status=editando
+tema=(a definir) vídeo 5 de 5 do pedido a1701 (Lula, com imagens)
+modelo=imagens
+origem=Telegram msg 1705 (pedido a1701)
