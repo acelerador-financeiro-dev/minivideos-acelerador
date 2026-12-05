@@ -1,6 +1,9 @@
 numero=K022
 perfil=@karam.cesar
 pedido=2026-12-05
-status=editando
-tema=(a definir pela fala) vídeo com print do perfil (939 seguidores) por 5 s na hora em que fala dos seguidores
+status=entregue
+modelo=motion
+tema=Série Dia 1: perfil criado do zero, tudo que a IA manda até 100 mil seguidores (Motion: cards dos números + print do perfil dele por 5,5 s nos seguidores)
+som=voz abafada no bruto (2 kHz -25 dB, 3 kHz -33 dB vs 400 Hz) -> DeepFilterNet + EQ (-10/-14 dB), 19 puf atenuados; final -14,3 LUFS, pico -1,5 dBFS
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK022/K022_Dia_1_Do_Zero.mp4
 origem=Telegram msg 532 (pedido k532; instrução texto+imagem msg 533)
