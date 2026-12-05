@@ -1,6 +1,7 @@
 numero=110
 pedido=2026-12-05
-status=editando
-tema=(a definir) vídeo 1 de 5 do pedido a1701
+status=entregue
+tema=Homem que só reclama da esposa traz pobreza pra casa - reflexivo (casal, Bíblia)
 modelo=minimalista
 origem=Telegram msg 1701 (pedido a1701)
+som=lapela abafada e baixa (-37,7 LUFS, 2-4 kHz -32 dB): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14,7 LUFS; ruído de fundo de -63 para -81 dB relativo
