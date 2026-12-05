@@ -1,9 +1,11 @@
 numero=K022
 perfil=@karam.cesar
 pedido=2026-12-05
-status=entregue
-modelo=motion
-tema=Série Dia 1: perfil criado do zero, tudo que a IA manda até 100 mil seguidores (Motion: cards dos números + print do perfil dele por 5,5 s nos seguidores)
+status=agendado
+modelo=minimalista
+tema=Série Dia 1: perfil criado do zero, tudo que a IA manda até 100 mil seguidores (Minimalista a pedido do César, msgs 520/522/540: frase de abertura, legenda simples, print do perfil por 5,5 s nos seguidores)
 som=voz abafada no bruto (2 kHz -25 dB, 3 kHz -33 dB vs 400 Hz) -> DeepFilterNet + EQ (-10/-14 dB), 19 puf atenuados; final -14,3 LUFS, pico -1,5 dBFS
-release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK022/K022_Dia_1_Do_Zero.mp4
-origem=Telegram msg 532 (pedido k532; instrução texto+imagem msg 533)
+release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK022/K022_Dia_1_Minimalista.mp4
+release_cards_nao_usar=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK022/K022_Dia_1_Do_Zero.mp4
+agendado=2026-12-05T20:00 (postar agora, pedido k540) via agenda_direta
+origem=Telegram msg 532 (pedido k532; instrução texto+imagem msg 533; confirmação msg 540)
