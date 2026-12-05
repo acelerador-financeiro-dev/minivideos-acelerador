@@ -1,6 +1,8 @@
 numero=114
 pedido=2026-12-05
-status=editando
-tema=(a definir) vídeo 5 de 5 do pedido a1701 (Lula, com imagens)
+status=entregue
+tema=Novo ministro (Trabuco) quer subir a idade da aposentadoria; IBGE 76,9 anos - tendência, imagens do Lula/Trabuco/Wolney + prints reais
 modelo=imagens
 origem=Telegram msg 1705 (pedido a1701)
+som=lapela abafada e baixa (-34,2 LUFS): canal 1 + DeepFilterNet + EQ de presença medida + compressão + whoosh nas trocas, -14,6 LUFS
+prints=098 (Estadão/g1, Lula, Trabuco, IMDS) + CNN Brasil 27/11 (IBGE 76,9), captura real via thum.io (anúncio do meio da página tirado)
