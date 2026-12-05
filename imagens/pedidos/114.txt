@@ -1,0 +1,17 @@
+lula	arte:Luiz Inácio Lula da Silva official photograph
+trabuco	arte:Luiz Carlos Trabuco Cappi
+wolney	arte:Wolney Queiroz ministro
+print_ibge	url:https://image.thum.io/get/width/1080/crop/1500/https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026
+print_cnn	url:https://image.thum.io/get/width/1080/crop/1500/https://www.cnnbrasil.com.br/nacional/brasil/expectativa-de-vida-sobe-para-769-anos-no-brasil-mostra-ibge/
+idosos_felizes	happy elderly couple walking park
+anos40	arte:Brazil 1940 street photograph
+bolo_aniversario	elderly birthday cake celebration
+cofrinho	piggy bank coins saving
+caixa_vazio	empty wallet no money
+promessa	politician speech podium microphone
+filhos_ajudam	adult children helping elderly parent
+banco_agencia	bank branch building
+calendario	calendar pages time passing
+reserva	jar of coins growing savings
+tabela	notebook budget table pen
+deus	sunrise sky light clouds
