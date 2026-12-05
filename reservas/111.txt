@@ -1,6 +1,7 @@
 numero=111
 pedido=2026-12-05
-status=editando
-tema=(a definir) vídeo 2 de 5 do pedido a1701
+status=entregue
+tema=A mulher sábia não ganha briga, ganha a casa (Provérbios 14:1) - reflexivo
 modelo=minimalista
 origem=Telegram msg 1702 (pedido a1701)
+som=lapela abafada e baixa (-39,7 LUFS): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14,6 LUFS
