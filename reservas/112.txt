@@ -1,6 +1,7 @@
 numero=112
 pedido=2026-12-05
-status=editando
-tema=(a definir) vídeo 3 de 5 do pedido a1701
+status=entregue
+tema=Mulher briguenta deixa homem pobre (Provérbios 21:9 e 31:11) - reflexivo, CTA comenta CASA
 modelo=minimalista
 origem=Telegram msg 1703 (pedido a1701)
+som=lapela abafada e baixa (-37,5 LUFS): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14,7 LUFS
