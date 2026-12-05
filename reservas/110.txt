@@ -1,7 +1,8 @@
 numero=110
 pedido=2026-12-05
-status=entregue
+status=agendado
 tema=Homem que só reclama da esposa traz pobreza pra casa - reflexivo (casal, Bíblia)
 modelo=minimalista
 origem=Telegram msg 1701 (pedido a1701)
 som=lapela abafada e baixa (-37,7 LUFS, 2-4 kHz -32 dB): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14,7 LUFS; ruído de fundo de -63 para -81 dB relativo
+agendado=2026-12-05T19:30 | postador direto (agenda_direta, pedido a1701)

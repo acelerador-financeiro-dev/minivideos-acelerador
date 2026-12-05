@@ -1,7 +1,8 @@
 numero=113
 pedido=2026-12-05
-status=entregue
+status=agendado
 tema=Dívida escondida trava a casa sem ninguém gritar (Serasa 49%, Amós 3:3) - reflexivo, CTA comenta DÍVIDA
 modelo=minimalista
 origem=Telegram msg 1704 (pedido a1701)
 som=lapela abafada e baixa (-37,3 LUFS): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14,7 LUFS
+agendado=2026-12-06T20:00 | postador direto (agenda_direta, pedido a1701)
