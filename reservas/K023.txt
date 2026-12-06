@@ -1,7 +1,8 @@
 numero=K023
 perfil=@karam.cesar
 pedido=2026-12-06
-status=editando
+status=entregue
 modelo=minimalista
 tema=Árvore de Natal (Minimalista; título também nos 7 s finais: digita ÁRVORE)
 origem=Telegram msg 626 (pedido k626; áudio msg 631)
+agendado=2026-12-06T20:24 | postador direto (Instagram e YouTube do Karam)
