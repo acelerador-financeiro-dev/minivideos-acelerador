@@ -1,0 +1,6 @@
+numero=115
+pedido=2026-12-06
+status=editando
+tema=Repara nessa árvore: escolha com sabedoria a mulher com quem vai casar (árvore de Natal da Mariana, casa vira lar) - reflexivo
+modelo=minimalista
+origem=Telegram msg 1824 (pedido a1824; instrução da msg 1819: minimalista, 07h no próximo dia livre)

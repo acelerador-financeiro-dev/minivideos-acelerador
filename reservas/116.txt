@@ -1,0 +1,6 @@
+numero=116
+pedido=2026-12-06
+status=editando
+tema=10 segundos na sua cozinha e eu já sei se você vai vencer (perdedor x vencedor, casa; gravação nova do tema do 095) - reflexivo
+modelo=imagens
+origem=Telegram msg 1828 (pedido a1824; instrução da msg 1826: edição de imagens, 07h)
