@@ -1,0 +1,27 @@
+cozinha_olhar	modern home kitchen interior
+pia_cheia	dirty dishes kitchen sink
+vitoria	man celebrating success sunrise
+casinha	small simple house
+dinheiro_nao	brazilian money wallet
+gaveta_org	organized shelf kitchen jars
+cadeira_roupa	clothes pile on chair
+prato_sujo	dirty plates leftover food table
+boletos	pile of bills envelopes
+bilhetes	sticky notes fridge
+baguncado	messy room
+mansao_nova	luxury mansion exterior
+quarto_rev	messy bedroom unmade bed
+kit_limpa	small studio apartment clean
+come_celular	eating while using smartphone
+cel_wc	man toilet smartphone
+tarefas	overwhelmed man desk papers
+exausto	stressed man hands on head
+metade	unfinished renovation room
+lar	family home living room happy
+paz	man relaxing sofa window
+cabeca_desliga	man drinking coffee calm morning
+visao	light bulb idea notebook
+cabeca_zona	confused man thinking scribble
+travado	man sitting sad alone
+pia_agora	clean kitchen sink faucet
+lavando	man washing dishes home
