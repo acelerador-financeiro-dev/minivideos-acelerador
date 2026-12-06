@@ -1,0 +1,19 @@
+roupa	laundry pile clothes
+roupa2	dirty laundry basket
+conta	invoice calculator bills
+conta2	unpaid bills debt
+geladeira	refrigerator magnets
+geladeira2	fridge kitchen
+mesa_cel	smartphone restaurant table food
+mesa_cel2	phone breakfast table
+wc	toilet bathroom
+louca	dishes washing sink
+louca2	dirty plate fork
+bagunca	clutter mess
+bagunca2	chaos room trash
+kitnet	small apartment interior
+corredor	luxury living room interior
+multitarefa	multitasking stress office
+planejar	man writing notebook window
+simples	cozy cottage house
+prateleira	tidy kitchen shelf plates
