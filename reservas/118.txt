@@ -1,0 +1,6 @@
+numero=118
+pedido=2026-12-06
+status=editando
+tema=React Tallis Gomes: 70 ou 80 horas por semana; dono que precisa disso é o gargalo da empresa
+modelo=reacao
+origem=Telegram msg 1841 (pedido a1840)

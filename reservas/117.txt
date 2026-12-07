@@ -1,0 +1,6 @@
+numero=117
+pedido=2026-12-06
+status=editando
+tema=React Lula: tem gente que vive de dividendo e morre sem pagar Imposto de Renda; virou lei em 2026
+modelo=reacao
+origem=Telegram msg 1840 (pedido a1840)

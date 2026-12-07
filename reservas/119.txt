@@ -1,0 +1,6 @@
+numero=119
+pedido=2026-12-06
+status=editando
+tema=React Roberto Justus: empresário virou vilão; quem decide isso é quem trabalha com você
+modelo=reacao
+origem=Telegram msg 1842 (pedido a1840)
