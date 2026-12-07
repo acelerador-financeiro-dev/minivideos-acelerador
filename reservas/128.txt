@@ -1,0 +1,6 @@
+numero=128
+pedido=2026-12-07
+status=editando
+tema=Isca: portabilidade de dívida
+modelo=motion
+origem=Telegram msg 2026 (pedido a2026)
