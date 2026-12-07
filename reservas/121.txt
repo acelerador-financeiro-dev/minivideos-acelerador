@@ -1,0 +1,5 @@
+numero=121
+pedido=2026-12-07
+status=editando
+tema=Isca MENTORIA (video 2)
+origem=Telegram msg 1917
