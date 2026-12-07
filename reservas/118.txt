@@ -1,6 +1,9 @@
 numero=118
 pedido=2026-12-06
-status=editando
+status=agendado
 tema=React Tallis Gomes: 70 ou 80 horas por semana; dono que precisa disso é o gargalo da empresa
 modelo=reacao
 origem=Telegram msg 1841 (pedido a1840)
+trecho=Café com Ferri (corte oficial, youtube.com/shorts/rIFpGkqn7LM), sem o palavrão do começo, 1,25x
+som=lapela abafada (2-4 kHz -35 dB): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14 LUFS
+agendado=2026-12-10T18:00 | postador direto (agenda_direta, pedido a1840)

@@ -1,6 +1,9 @@
 numero=119
 pedido=2026-12-06
-status=editando
+status=agendado
 tema=React Roberto Justus: empresário virou vilão; quem decide isso é quem trabalha com você
 modelo=reacao
 origem=Telegram msg 1842 (pedido a1840)
+trecho=entrevista do Justus (youtube.com/watch?v=Sz5X3FbreLE), só existe em 360x640, 1,2x
+som=lapela abafada (2-4 kHz -35 dB): canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14 LUFS
+agendado=2026-12-11T18:00 | postador direto (agenda_direta, pedido a1840)
