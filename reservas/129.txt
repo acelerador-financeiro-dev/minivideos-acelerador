@@ -1,0 +1,6 @@
+numero=129
+pedido=2026-12-07
+status=editando
+tema=O único lugar da casa onde ele encontra paz é o banheiro (casal, dinheiro e cobrança; comenta CASA) - reflexivo
+modelo=minimalista
+origem=Telegram msgs 2075 e 2076, um vídeo só (pedido a2073; instrução da msg 2077: minimalista, no máximo 2:59)
