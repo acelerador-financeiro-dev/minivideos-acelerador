@@ -1,5 +1,8 @@
 numero=121
 pedido=2026-12-07
-status=editando
-tema=Isca MENTORIA (video 2)
-origem=Telegram msg 1917
+status=agendado
+tema=Isca MENTORIA: dever pro banco pra salvar a casa, compensa? (mesmo caso, com os números)
+modelo=motion
+origem=Telegram msg 1917 (pedido a1916)
+som=veio baixo e abafado: canal 1 + limpeza de ruído + presença suave + -14,7 LUFS, pico -1,8 dB
+agendado=2026-12-08T16:30 | postador direto (agenda_direta, pedido a1916)

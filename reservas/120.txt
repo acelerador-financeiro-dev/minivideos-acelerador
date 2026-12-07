@@ -1,5 +1,8 @@
 numero=120
 pedido=2026-12-07
-status=editando
-tema=Isca MENTORIA (video 1)
-origem=Telegram msg 1916
+status=agendado
+tema=Isca MENTORIA: estourar o cartão pra quitar a casa, vale a pena? (caso de uma mentorada)
+modelo=imagens
+origem=Telegram msg 1916 (pedido a1916)
+som=veio baixo e abafado: canal 1 + limpeza de ruído + presença suave + -14,8 LUFS, pico -1,7 dB
+agendado=2026-12-07T16:30 | postador direto (agenda_direta, pedido a1916)
