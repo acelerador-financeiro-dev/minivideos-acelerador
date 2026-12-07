@@ -1,0 +1,6 @@
+numero=122
+pedido=2026-12-07
+status=editando
+tema=React Cida do BBB 4: ganhou R$ 500 mil e perdeu tudo; dinheiro grande sem plano vira alvo
+modelo=reacao
+origem=Telegram msgs 1866 e 1867 (pedido a1866)
