@@ -1,0 +1,6 @@
+numero=130
+pedido=2026-12-07
+status=editando
+tema=React mãe e Coca-Cola (2º): "Mãe que dá tudo cria filho que não vai ter nada" (Provérbios 29:15)
+modelo=reacao
+origem=Telegram msg 2096 (pedido a2096; instrução da msg 2092)
