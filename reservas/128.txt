@@ -1,6 +1,8 @@
 numero=128
 pedido=2026-12-07
-status=editando
-tema=Isca: portabilidade de dívida
+status=agendado
+tema=Isca GUIA: sua dívida pode mudar de banco (portabilidade de crédito, R$ 1.437 x R$ 1.058)
 modelo=motion
 origem=Telegram msg 2026 (pedido a2026)
+som=veio abafado: canal 1 + limpeza de ruído + presença suave, -14,6 LUFS, pico -1,5 dB
+agendado=2026-12-09T16:30 | postador direto (agenda_direta, pedido a2026)
