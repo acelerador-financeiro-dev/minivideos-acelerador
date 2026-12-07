@@ -1,6 +1,9 @@
 numero=124
 pedido=2026-12-07
-status=editando
+status=aguardando trecho original
 tema=React seu Fredolino (Mega-Sena): ganhou R$ 10 milhões e entregou o cartão do banco para o sócio
 modelo=reacao
 origem=Telegram msg 1880 (pedido a1879)
+cta=falado por ele no vídeo (salvar, comentar e seguir)
+trecho=falta achar e baixar: entrevista à RBS TV, 20/04/2022 (g1 RS)
+som=microfone abafado: canal 1 + DeepFilterNet + presença suave (+9 dB) + compressão

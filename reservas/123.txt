@@ -1,6 +1,9 @@
 numero=123
 pedido=2026-12-07
-status=editando
+status=aguardando trecho original
 tema=React Rodrigo Cowboy (BBB 2): sacou R$ 500 mil e pôs 70% num negócio só, sem reserva
 modelo=reacao
 origem=Telegram msg 1879 (pedido a1879)
+cta=falado por ele no vídeo, palavra AULA
+trecho=falta baixar: Domingo Show, 2019 (youtube.com/watch?v=C_cTh_7HlH8)
+som=microfone abafado: canal 1 + DeepFilterNet + presença suave (+9 dB) + compressão
