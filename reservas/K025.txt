@@ -1,0 +1,7 @@
+numero=K025
+perfil=@karam.cesar
+pedido=2026-12-07
+status=editando
+modelo=minimalista
+tema=Árvore de Natal, 2º vídeo (reflexivo, Minimalista; comenta ÁRVORE nos 7 s finais)
+origem=Telegram msg 710 (pedido k710; áudio msg 711)
