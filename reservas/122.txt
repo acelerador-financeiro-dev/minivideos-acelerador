@@ -1,9 +1,9 @@
 numero=122
 pedido=2026-12-07
-status=aguardando trecho original
+status=entregue
 tema=React Cida do BBB 4: ganhou R$ 500 mil e perdeu tudo; dinheiro grande sem plano vira alvo
 modelo=reacao
 origem=Telegram msgs 1866 e 1867 (pedido a1866)
 cta=CTA padrão 01, palavra AULA (msg 1867, igual ao 1905)
-trecho=falta baixar: Domingo Show, 2019 (youtube.com/watch?v=AKU2a8043ME)
+trecho=Domingo Show, 2019 (youtube.com/watch?v=AKU2a8043ME), 0:15.95-0:22.15 + 0:47.75-0:58.75, 1,2x
 som=microfone abafado (2-3 kHz 16 dB abaixo do alvo): canal 1 + DeepFilterNet + presença suave (+9 dB) + compressão
