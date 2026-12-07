@@ -1,6 +1,9 @@
 numero=117
 pedido=2026-12-06
-status=editando
-tema=React Lula: tem gente que vive de dividendo e morre sem pagar Imposto de Renda; virou lei em 2026
+status=agendado
+tema=React Lula: rico recebe como dividendo e não paga Imposto de Renda; virou lei em 2026
 modelo=reacao
 origem=Telegram msg 1840 (pedido a1840)
+trecho=CNN 360º (youtube.com/watch?v=XkZUodMamhE, live de 05/09/2023), até "e não paga", 1,2x
+som=lapela abafada: canal 1 + DeepFilterNet + EQ de presença medida + compressão + -14 LUFS
+agendado=2026-12-12T18:00 | postador direto (agenda_direta, pedido a1840)
