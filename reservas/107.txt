@@ -1,6 +1,7 @@
 numero=107
 pedido=2026-12-01
-status=entregue
+status=agendado 2026-12-03 16:30 (sessão Conteúdo)
 tema=Isca com a Mariana: parcelar ou pagar à vista no cartão (celular, roupa, gasolina, viagem, mercado, eletrodoméstico; CTA comenta ANÁLISE) - Motion com fotos e cards, modelado no Reel do @eupedrosanches
-origem=Telegram msg 1450 (áudio 1451)
+versao_c=107c entregue 2026-12-07 (cor refeita, sem clarão; tabela acima das cabeças; capa 107c), sem data para postar
+origem=Telegram msg 1450 (áudio 1451); correção msg 1658
 modelo=motion
