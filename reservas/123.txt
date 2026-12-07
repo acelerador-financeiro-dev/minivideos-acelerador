@@ -1,0 +1,6 @@
+numero=123
+pedido=2026-12-07
+status=editando
+tema=React Rodrigo Cowboy (BBB 2): sacou R$ 500 mil e pôs 70% num negócio só, sem reserva
+modelo=reacao
+origem=Telegram msg 1879 (pedido a1879)

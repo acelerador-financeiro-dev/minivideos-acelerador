@@ -1,0 +1,6 @@
+numero=124
+pedido=2026-12-07
+status=editando
+tema=React seu Fredolino (Mega-Sena): ganhou R$ 10 milhões e entregou o cartão do banco para o sócio
+modelo=reacao
+origem=Telegram msg 1880 (pedido a1879)
