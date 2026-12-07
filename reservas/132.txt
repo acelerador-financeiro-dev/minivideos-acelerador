@@ -1,0 +1,6 @@
+numero=132
+pedido=2026-12-07
+status=editando
+modelo=imagens
+tema=Perdedor x Vencedor: descansar depois do almoço
+origem=Telegram msg 2105

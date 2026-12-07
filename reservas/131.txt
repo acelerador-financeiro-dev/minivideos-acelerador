@@ -1,0 +1,6 @@
+numero=131
+pedido=2026-12-07
+status=editando
+modelo=motion
+tema=O preço do carro quitado (carro de R$ 120 mil custa R$ 3.900 por mês)
+origem=Telegram msg 2109
