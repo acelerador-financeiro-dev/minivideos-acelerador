@@ -1,0 +1,5 @@
+numero=133
+pedido=2026-12-07
+status=editando
+tema=isca 1 (a transcrever)
+origem=Telegram msg 2115

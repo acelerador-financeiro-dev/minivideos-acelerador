@@ -1,0 +1,6 @@
+numero=135
+pedido=2026-12-07
+status=editando
+modelo=motion
+tema=reflexivo com números (a transcrever)
+origem=Telegram msg 2117

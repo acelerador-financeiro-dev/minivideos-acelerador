@@ -1,0 +1,5 @@
+numero=134
+pedido=2026-12-07
+status=editando
+tema=isca 2 (a transcrever)
+origem=Telegram msg 2116
