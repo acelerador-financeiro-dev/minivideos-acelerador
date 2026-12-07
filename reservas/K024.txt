@@ -1,7 +1,8 @@
 numero=K024
 perfil=@karam.cesar
 pedido=2026-12-07
-status=editando
+status=agendado
 modelo=minimalista
-tema=Reflexivo (Minimalista)
+tema=Trabalhe no domingo, descanse na segunda (reflexivo, Minimalista)
 origem=Telegram msg 678 (pedido k678; áudio msg 679)
+agendado=2026-12-07T07:00 | postador direto (Instagram e YouTube do Karam)
