@@ -1,0 +1,9 @@
+numero=127
+pedido=2026-12-07
+status=aguardando trecho original
+tema=React Andreia Justos (mecânica que ficou doente): quem socorre todo mundo muitas vezes quebra sozinho
+modelo=reacao
+origem=Telegram msg 1892 (pedido a1890)
+cta=falado por ele no vídeo (comentar e compartilhar)
+trecho=falta baixar: instagram.com/reel/DgcuT-QxuTQ, 0:00 a 0:10 + 0:23 a 0:38 + 0:57 a 1:09
+som=microfone abafado: canal 1 + DeepFilterNet + presença suave (+9 dB) + compressão
