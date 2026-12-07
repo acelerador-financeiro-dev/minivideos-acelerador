@@ -1,9 +1,9 @@
 numero=125
 pedido=2026-12-07
-status=aguardando trecho original
+status=entregue
 tema=React Malévola Alves (Tigrinho x Mega-Sena): quem ganha conta para todo mundo, quem perde não conta nem para a esposa
 modelo=reacao
 origem=Telegram msg 1890 (pedido a1890)
 cta=falado por ele no vídeo (seguir o perfil)
-trecho=falta baixar: instagram.com/reel/Dglb1O1Jw7J, 0:26 a 0:46
+trecho=instagram.com/reel/Dglb1O1Jw7J, 0:26 a 0:46 (1,2x)
 som=microfone abafado: canal 1 + DeepFilterNet + presença suave (+9 dB) + compressão
