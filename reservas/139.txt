@@ -1,6 +1,8 @@
 numero=139
 pedido=2026-12-08
-status=editando
+status=entregue
 modelo=imagens
-tema=Fiuk: crise financeira e perfil em plataforma adulta
+tema=Deu dinheiro, então tá certo? (Fiuk: crise financeira e perfil em plataforma adulta)
 origem=Telegram msg 2253 (pedido a2253)
+som=veio abafado (-33,4 LUFS): canal 1 + limpeza de ruído + presença suave, -14,4 LUFS, pico -4,8 dB
+agendado=2026-12-08T17:30 | postador direto (agenda_direta, pedido a2253)
