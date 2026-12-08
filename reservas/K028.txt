@@ -1,7 +1,8 @@
 numero=K028
 perfil=@karam.cesar
 pedido=2026-12-08
-status=editando
+status=agendado
 modelo=minimalista
-tema=Série 100 mil seguidores, Dia 5 (Minimalista)
+tema=Série 100 mil seguidores, Dia 5: como eu edito meus vídeos sem fazer quase nada (Minimalista)
 origem=Telegram msg 872 (pedido k872; áudio msg 851 do k848)
+agendado=2026-12-09T18:00 | postador direto (Instagram e YouTube do Karam)
