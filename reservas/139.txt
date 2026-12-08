@@ -1,0 +1,6 @@
+numero=139
+pedido=2026-12-08
+status=editando
+modelo=imagens
+tema=Fiuk: crise financeira e perfil em plataforma adulta
+origem=Telegram msg 2253 (pedido a2253)
