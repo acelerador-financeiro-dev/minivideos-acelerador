@@ -1,0 +1,7 @@
+numero=K027
+perfil=@karam.cesar
+pedido=2026-12-07
+status=editando
+modelo=minimalista
+tema=Série 100 mil seguidores, vídeo de 08/12 (Minimalista)
+origem=Telegram msgs 848 e 849 (pedido k848; áudios msgs 850 e 851)
