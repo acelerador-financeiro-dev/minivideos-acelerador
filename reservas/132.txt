@@ -1,6 +1,7 @@
 numero=132
 pedido=2026-12-07
-status=editando
+status=entregue
 modelo=imagens
 tema=Perdedor x Vencedor: descansar depois do almoço
 origem=Telegram msg 2105
+agendado=2026-12-10T07:00 | postador direto (Instagram e YouTube)
