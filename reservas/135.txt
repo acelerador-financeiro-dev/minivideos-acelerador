@@ -1,6 +1,6 @@
 numero=135
 pedido=2026-12-07
 status=editando
+tema=O carro tá quitado, mas você ainda paga (2ª gravação do tema do 131, carro de R$ 120 mil) - reflexivo
 modelo=motion
-tema=reflexivo com números (a transcrever)
-origem=Telegram msg 2117
+origem=Telegram msg 2117 (pedido a2115)

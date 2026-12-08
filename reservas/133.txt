@@ -1,5 +1,6 @@
 numero=133
 pedido=2026-12-07
 status=editando
-tema=isca 1 (a transcrever)
-origem=Telegram msg 2115
+tema=Isca MENTORIA: tem dívida que suja o nome e tem dívida que toma a sua casa (caso da mentorada, 3ª versão)
+modelo=imagens
+origem=Telegram msg 2115 (pedido a2115)

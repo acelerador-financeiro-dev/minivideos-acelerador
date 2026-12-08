@@ -1,5 +1,6 @@
 numero=134
 pedido=2026-12-07
 status=editando
-tema=isca 2 (a transcrever)
-origem=Telegram msg 2116
+tema=Isca CONSULTORIA: quitar a casa com o limite do cartão? (caso da cliente, 4ª versão, 40% de economia)
+modelo=motion
+origem=Telegram msg 2116 (pedido a2115)
