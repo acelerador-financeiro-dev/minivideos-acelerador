@@ -1,0 +1,6 @@
+numero=137
+pedido=2026-12-07
+status=editando
+tema=Variação do reflexivo do motoboy (a definir pela fala)
+modelo=minimalista
+origem=Telegram msg 2140 (pedido a2135)
