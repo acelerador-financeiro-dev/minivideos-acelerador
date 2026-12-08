@@ -1,0 +1,6 @@
+numero=138
+pedido=2026-12-07
+status=editando
+tema=em edição
+modelo=minimalista
+origem=Telegram msg 2131 (pedido a2131)
