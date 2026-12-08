@@ -1,6 +1,8 @@
 numero=138
 pedido=2026-12-07
-status=editando
-tema=em edição
+status=entregue
+tema=Tem casal que só tem paz no banheiro (comenta CASA; variação do 129) - reflexivo
 modelo=minimalista
 origem=Telegram msg 2131 (pedido a2131)
+som=veio abafado (-32,1 LUFS): canal 1 + limpeza de ruído + presença suave, -14,5 LUFS, pico -4,4 dB
+agendado=2026-12-18T07:00 | postador direto (agenda_direta, pedido a2131)
