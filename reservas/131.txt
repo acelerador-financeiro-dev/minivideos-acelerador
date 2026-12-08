@@ -1,6 +1,7 @@
 numero=131
 pedido=2026-12-07
-status=editando
+status=entregue
 modelo=motion
 tema=O preço do carro quitado (carro de R$ 120 mil custa R$ 3.900 por mês)
 origem=Telegram msg 2109
+agendado=2026-12-08T11:00 | postador direto (Instagram e YouTube)
