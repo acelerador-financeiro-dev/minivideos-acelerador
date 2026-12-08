@@ -1,6 +1,8 @@
 numero=133
 pedido=2026-12-07
-status=editando
+status=agendado
 tema=Isca MENTORIA: tem dívida que suja o nome e tem dívida que toma a sua casa (caso da mentorada, 3ª versão)
 modelo=imagens
 origem=Telegram msg 2115 (pedido a2115)
+som=veio abafado: canal 1 + limpeza de ruído + presença suave, -14,2 LUFS, pico -2,2 dB
+agendado=2026-12-10T16:30 | postador direto (agenda_direta, pedido a2115)

@@ -1,6 +1,8 @@
 numero=134
 pedido=2026-12-07
-status=editando
+status=agendado
 tema=Isca CONSULTORIA: quitar a casa com o limite do cartão? (caso da cliente, 4ª versão, 40% de economia)
 modelo=motion
 origem=Telegram msg 2116 (pedido a2115)
+som=veio abafado: canal 1 + limpeza de ruído + presença suave, -14,3 LUFS, pico -1,4 dB
+agendado=2026-12-12T16:30 | postador direto (agenda_direta, pedido a2115)

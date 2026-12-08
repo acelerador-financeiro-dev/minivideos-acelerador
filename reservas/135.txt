@@ -1,6 +1,8 @@
 numero=135
 pedido=2026-12-07
-status=editando
+status=agendado
 tema=O carro tá quitado, mas você ainda paga (2ª gravação do tema do 131, carro de R$ 120 mil) - reflexivo
 modelo=motion
 origem=Telegram msg 2117 (pedido a2115)
+som=veio abafado: canal 1 + limpeza de ruído + presença suave, -14,4 LUFS, pico -1,4 dB
+agendado=2026-12-12T07:00 | postador direto (agenda_direta, pedido a2115)
