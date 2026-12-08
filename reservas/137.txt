@@ -1,6 +1,8 @@
 numero=137
 pedido=2026-12-07
-status=editando
-tema=Variação do reflexivo do motoboy (a definir pela fala)
+status=pronto, aguardando liberação da prévia
+tema=Fórmula de riqueza: 5 reais pro motoboy (variação do 136) - reflexivo
 modelo=minimalista
 origem=Telegram msg 2140 (pedido a2135)
+som=-20,0 LUFS no bruto: limpeza de ruído + presença suave, -14,0 LUFS, pico -4,8 dB
+data_prevista=2026-12-20T07:00 (ainda não agendado; uma semana depois do 136)

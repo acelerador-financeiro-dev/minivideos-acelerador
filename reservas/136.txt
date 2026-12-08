@@ -1,6 +1,8 @@
 numero=136
 pedido=2026-12-07
-status=editando
-tema=Reflexivo do motoboy (a definir pela fala)
+status=pronto, aguardando liberação da prévia
+tema=Quer enriquecer? Dê gorjeta pro motoboy (comenta SEMENTE: treinamento de 4 horas grátis) - reflexivo
 modelo=minimalista
 origem=Telegram msg 2135 (pedido a2135)
+som=veio abafado (-32,0 LUFS): canal 1 + limpeza de ruído + presença suave, -14,3 LUFS, pico -4,4 dB
+data_prevista=2026-12-13T07:00 (ainda não agendado)
