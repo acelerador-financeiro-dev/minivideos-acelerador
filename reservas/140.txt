@@ -1,6 +1,7 @@
 numero=140
 pedido=2026-12-10
-status=entregue
+status=postado
+postado=2026-12-10T20:03 | https://www.instagram.com/reel/DgySl0bJjiP/ | https://www.youtube.com/shorts/8KLUuz2oaI4
 tema=Antes de chamar sua mulher de gastadeira: gasto que some x gasto que fica e 3 regras pro casal parar de brigar por dinheiro
 modelo=motion
 origem=Telegram msg 2315 (pedido a2315)

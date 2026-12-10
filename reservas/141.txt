@@ -1,5 +1,8 @@
 numero=141
 pedido=2026-12-10
-status=editando
-tema=(vídeo maior, acelerado 1,2x; tema a confirmar)
+status=agendado
+tema=Ame as pessoas e use o dinheiro (empresário x funcionários, empatia; Mateus 22:39 e 6:33) - reflexivo, acelerado 1,2x
+modelo=minimalista
 origem=Telegram msg 2316 (pedido a2315)
+som=veio abafado: DeepFilterNet + presença suave, -14,4 LUFS, pico -1,3 dB
+agendado=2026-12-11T11:00 | postador direto (agenda_direta, pedido a2315)
