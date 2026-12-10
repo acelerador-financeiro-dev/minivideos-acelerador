@@ -1,0 +1,5 @@
+numero=141
+pedido=2026-12-10
+status=editando
+tema=(vídeo maior, acelerado 1,2x; tema a confirmar)
+origem=Telegram msg 2316 (pedido a2315)
