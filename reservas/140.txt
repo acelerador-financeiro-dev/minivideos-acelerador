@@ -1,6 +1,7 @@
 numero=140
 pedido=2026-12-10
-status=editando
-tema=Antes de chamar sua mulher de gastadeira: 3 regras pro casal parar de brigar por dinheiro
+status=entregue
+tema=Antes de chamar sua mulher de gastadeira: gasto que some x gasto que fica e 3 regras pro casal parar de brigar por dinheiro
 modelo=motion
 origem=Telegram msg 2315 (pedido a2315)
+som=veio abafado: DeepFilterNet + presença suave, -14,5 LUFS, pico -1,3 dB
