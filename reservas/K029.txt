@@ -1,6 +1,0 @@
-numero=K029
-perfil=@karam.cesar
-pedido=2026-12-11
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 919 (pedido k919; áudio msg 920)

@@ -1,0 +1,7 @@
+numero=K031
+perfil=@karam.cesar
+pedido=2026-12-11
+status=entregue
+modelo=motion
+tema=Série 100 mil seguidores, Dia 6: vídeo repetido por erro bateu 862 mil views (Motion, prints com dados oficiais)
+origem=Telegram msg 919 (pedido k919; áudio msg 920; ordem msg 915). Pasta de edição /root/videos/edicao/K029 (K029 e K030 já existiam sem reserva).
