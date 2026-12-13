@@ -1,6 +1,7 @@
 numero=142
 pedido=2026-12-13
-status=editando
-tema=(em transcrição)
+status=entregue
+tema=Mulher que briga todo dia trava o dinheiro da casa (separação custa caro, Provérbios 14:1, sábia x briguenta) - reflexivo, CTA CASA
 modelo=minimalista
 origem=Telegram msg 2381 (pedido a2381)
+som=veio baixo e abafado (-32,6 LUFS): DeepFilterNet -a 18 + presença suave (receita do 141)
