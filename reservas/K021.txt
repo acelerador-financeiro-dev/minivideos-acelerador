@@ -7,4 +7,4 @@ tema=React "40 vídeos em 3 dias" (reel https://www.instagram.com/reel/DfzdZ2xxS
 origem=Telegram msg 431 (pedido k431; instrução "Mais um! Edite Skill minimalista também", msg 421; trecho entregue pela sessão Conteúdo 01/12 22h40)
 trecho=/root/conteudo/roteiros/react-k431/trecho-k021-caio.mp4 (20,8 s a 1,2x = 17,3 s)
 release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/vK021/K021_40_Videos_Em_3_Dias.mp4
-agendado=2026-12-03 16:30 | postador direto (Instagram Reel de teste + YouTube Karam)
+agendado=2026-12-05 16:30 | postador direto (Instagram Reel de teste + YouTube Karam)

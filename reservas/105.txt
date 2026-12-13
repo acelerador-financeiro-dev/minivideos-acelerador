@@ -9,4 +9,4 @@ visual=frase de abertura 2 linhas NO PEITO y 1345-1547 de 0 a 3 s (rosto alto: c
 som=bruto abafado (2 kHz -21, 3 kHz -26 dB vs 400 Hz); DeepFilterNet + EQ da lapela + de-esser + compressão; atraso de 30 ms corrigido; 20 puf atenuados; final -14,0 LUFS, pico -1,4 dB
 conferencia=REPROVADA por falso positivo: conferir-edicao.py só procura a frase de abertura acima de y 1100; AVISAR_FORCAR bloqueado no acesso do editor. Prévia não saiu.
 release=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v105/105_Maior_Prova_De_Amor.mp4
-agenda=prevista 2026-12-07 07:00, NÃO agendado (esperando a prévia ser liberada)
+agenda=2026-12-07 07:00 (agendado pela sessão Conteúdo 01/12, prévia msg 1491)
