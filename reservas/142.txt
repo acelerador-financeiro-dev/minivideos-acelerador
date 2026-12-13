@@ -1,0 +1,6 @@
+numero=142
+pedido=2026-12-13
+status=editando
+tema=(em transcrição)
+modelo=minimalista
+origem=Telegram msg 2381 (pedido a2381)
