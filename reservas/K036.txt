@@ -1,0 +1,6 @@
+numero=K036
+perfil=@karam.cesar
+pedido=2026-12-18
+status=editando
+tema=Série 100 mil seguidores (vídeo de 18/12)
+origem=Telegram msg 993 (pedido k993; áudio msg 994, texto 995 "editar imediatamente")
