@@ -1,0 +1,6 @@
+numero=K037
+perfil=@karam.cesar
+pedido=2026-12-18
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 1013 (pedido k1013, sem instrução; herda a ordem do áudio 994: o dia seguinte da série editado na sequência)
