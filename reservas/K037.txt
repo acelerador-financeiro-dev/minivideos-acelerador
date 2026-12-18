@@ -1,6 +1,8 @@
 numero=K037
 perfil=@karam.cesar
 pedido=2026-12-18
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 1013 (pedido k1013, sem instrução; herda a ordem do áudio 994: o dia seguinte da série editado na sequência)
+status=entregue
+agendado=2026-12-19T18:00 | postador direto (Instagram Reel de teste + YouTube Karam)
+modelo=motion
+tema=Série 100 mil seguidores, Dia 8: a IA mandou criar o grupo Leads Máquina e o placar do funil (7 comentaram, 1 lead, 1 qualificado) (Motion)
+origem=Telegram msg 1013 (pedido k1013, sem instrução; herda a ordem do áudio 994: o dia seguinte da série editado na sequência). Pasta /root/videos/edicao/K037.
