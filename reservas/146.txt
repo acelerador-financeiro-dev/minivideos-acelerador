@@ -1,0 +1,6 @@
+numero=146
+pedido=2026-12-21
+status=editando
+tema=(a definir pela fala) reflexivo, sexta 25/12 07h
+modelo=minimalista
+origem=Telegram msg 2650 (pedido a2644; reflexivo, só na sexta 7h)
