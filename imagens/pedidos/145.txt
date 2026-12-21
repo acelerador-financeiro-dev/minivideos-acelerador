@@ -1,0 +1,8 @@
+mae_conversa	mother talking to child at home
+adulto_casa_pais	adult son living with parents at home
+mae_paga	worried woman paying bills phone
+crescer	child growing up into adult
+pede_dinheiro	young man asking mother for money
+natal_simples	simple christmas gift family home
+filha_pede	child pointing toy store asking mother
+emprestimo	hands handing money loan
