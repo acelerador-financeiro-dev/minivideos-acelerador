@@ -1,5 +1,8 @@
 numero=144
 pedido=2026-12-21
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 2618 (postar 19h30 ou 20h)
+status=entregue
+tema=React mãe da Coca-Cola, regravação: "Mãe boazinha demais deixa o filho pobre" (Provérbios 29:17; quem tem dó de filho pequeno sustenta filho grande; CTA SEMENTE). Nova gravação do tema do 102 (06/12), não é o mesmo take.
+modelo=reacao
+origem=Telegram msg 2618 (pedido a2612, postar 19h30 ou 20h)
+som=lapela abafada: DeepFilterNet + presença suave, -14 LUFS
+agendado=2026-12-21T20:00 | postador direto (agenda_direta, pedido a2612)
