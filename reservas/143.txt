@@ -1,5 +1,8 @@
 numero=143
 pedido=2026-12-21
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 2612 (postar agora)
+status=entregue
+tema=3 formas de estragar um filho achando que é amor (pai e filho, reflexivo; parcelar, não aguentar choro, pai amigão)
+modelo=minimalista
+origem=Telegram msg 2612 (pedido a2612, postar agora)
+som=lapela abafada: DeepFilterNet + presença suave, -14 LUFS, pico -1,5 dB
+agendado=2026-12-21 (agora) | postador direto (agenda_direta, pedido a2612)
