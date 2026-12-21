@@ -1,0 +1,5 @@
+numero=144
+pedido=2026-12-21
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 2618 (postar 19h30 ou 20h)
