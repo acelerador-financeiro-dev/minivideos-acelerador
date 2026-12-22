@@ -1,6 +1,7 @@
 numero=146
 pedido=2026-12-21
-status=editando
+status=entregue
 tema=Mulher briguenta deixa o homem pobre (reflexivo, CTA SEMENTE; msgs 2650 + 2651 juntas)
 modelo=minimalista
 origem=Telegram msgs 2650 e 2651 (pedido a2644; reflexivo, só na sexta 25/12 7h)
+agendado=2026-12-25T07:00 | postador direto (agenda_direta a2644)
