@@ -1,6 +1,6 @@
 numero=146
 pedido=2026-12-21
 status=editando
-tema=(a definir pela fala) reflexivo, sexta 25/12 07h
+tema=Mulher briguenta deixa o homem pobre (reflexivo, CTA SEMENTE; msgs 2650 + 2651 juntas)
 modelo=minimalista
-origem=Telegram msg 2650 (pedido a2644; reflexivo, só na sexta 7h)
+origem=Telegram msgs 2650 e 2651 (pedido a2644; reflexivo, só na sexta 25/12 7h)

@@ -1,5 +1,5 @@
 numero=147
 pedido=2026-12-21
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 2651 (pedido a2644; sem instrução de horário)
+status=cancelado
+tema=juntado ao 146 (msg 2651 é a 2ª parte da gravação da msg 2650: CTA SEMENTE)
+origem=Telegram msg 2651 (pedido a2644)
