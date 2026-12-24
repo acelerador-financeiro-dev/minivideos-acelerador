@@ -1,0 +1,6 @@
+numero=K038
+pedido=2026-12-24 20:40
+status=editando
+tema=Dia 9 da série: a IA mandou eu parar de falar do assunto que mais me deu view, e eu falei não
+origem=Telegram msg 1075 (áudio 1073)
+modelo=motion
