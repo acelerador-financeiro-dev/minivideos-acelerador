@@ -1,5 +1,8 @@
 numero=150
 pedido=2026-12-24
 status=editando
-tema=(a definir pela fala)
+tema=Para de juntar milha: milha é pra quem já domina o dinheiro; teste de pagar hoje tudo que está no cartão; volta pro Pix e débito (série de milhas, segundas 16h30)
+modelo=imagens
 origem=Telegram msg 2935 (pedido a2935)
+som=lapela abafada (2 kHz -31 dB): EQ de presença suave (+9 dB), -14 LUFS
+corte=tirado "tá certo? E aí eu tenho. Pronto, aqui vai ter que ter um corte" e a 1ª tentativa do CTA (ficou a 2ª)
