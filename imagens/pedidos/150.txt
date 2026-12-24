@@ -1,0 +1,14 @@
+aviao	airplane flying sky
+aeroporto	airport passenger luggage
+passaporte	passport boarding pass travel
+palestra	seminar audience classroom
+notebook_aula	online course laptop study
+plateia	crowd audience hands up
+banco_predio	bank building facade
+coracao	heart emotion impulse
+pontos	reward points loyalty card
+pix_celular	paying with smartphone qr code
+debito	debit card payment terminal
+comentarios	typing message smartphone hands
+pensando	man thinking decision
+livre	happy free man arms open
