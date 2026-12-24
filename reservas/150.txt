@@ -1,8 +1,10 @@
 numero=150
 pedido=2026-12-24
-status=editando
+status=agendado
 tema=Para de juntar milha: milha é pra quem já domina o dinheiro; teste de pagar hoje tudo que está no cartão; volta pro Pix e débito (série de milhas, segundas 16h30)
 modelo=imagens
 origem=Telegram msg 2935 (pedido a2935)
 som=lapela abafada (2 kHz -31 dB): EQ de presença suave (+9 dB), -14 LUFS
 corte=tirado "tá certo? E aí eu tenho. Pronto, aqui vai ter que ter um corte" e a 1ª tentativa do CTA (ficou a 2ª)
+legenda=revisada; "e dá conta" -> "e a conta" (juiz)
+agendado=2027-01-11T16:30 | postador direto (Instagram + YouTube), série de milhas, 4º vídeo (segundas 16h30)
