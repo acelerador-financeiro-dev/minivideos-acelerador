@@ -1,6 +1,9 @@
 numero=149
 pedido=2026-12-24
-status=editando
-tema=McDonald's (tendência, print da notícia no começo)
+status=aguardando print
+tema=McDonald's testa parcelar lanche em 3x sem juros (acima de R$ 85): parcela troca a pergunta, 28 sempre cabe; vencedor decide antes e parcela só bem durável
 modelo=imagens
 origem=Telegram msg 2834 (pedido a2834)
+som=lapela abafada (agudos -31 dB em 2 kHz): EQ de presença, -14,8 LUFS, pico -1,3 dB, agudos aprovados
+pedido_horario=2026-12-24T16:30
+falta=print real da notícia (Chrome não liberado ao editor); receita em /root/videos/edicao/149/FALTA-PRINTS.md
