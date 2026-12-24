@@ -1,0 +1,5 @@
+numero=148
+pedido=2026-12-24
+status=editando
+tema=(definindo pela fala)
+origem=Telegram msg 2814 (pedido a2814)
