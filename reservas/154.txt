@@ -1,0 +1,6 @@
+numero=154
+pedido=2026-12-24
+status=editando
+tema=2º vídeo do pedido a2927 (msg 2928)
+modelo=imagens
+origem=Telegram msg 2928 (pedido a2927)

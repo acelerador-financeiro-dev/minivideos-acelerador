@@ -1,0 +1,6 @@
+numero=153
+pedido=2026-12-24
+status=editando
+tema=série das milhas, 2º vídeo (msg 2927), enxugar e cortar o trecho dos 4 ou 5%
+modelo=imagens
+origem=Telegram msg 2927 (pedido a2927)
