@@ -1,6 +1,6 @@
 numero=148
 pedido=2026-12-24
-status=entregue
+status=postado
 agendado=2026-12-24T15:02 | postador direto (Instagram + YouTube), postagem imediata pedida
 tema=Milha no cartão x juro do rotativo: R$ 3 mil viram mil pontos (R$ 20 a 30), rotativo ~15% ao mês; milha só pra quem paga a fatura inteira
 modelo=motion
