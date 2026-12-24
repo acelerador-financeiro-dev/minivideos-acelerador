@@ -1,0 +1,5 @@
+numero=150
+pedido=2026-12-24
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 2935 (pedido a2935)
