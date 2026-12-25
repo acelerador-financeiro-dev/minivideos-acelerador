@@ -4,3 +4,4 @@ status=entregue
 tema=React de Natal (Karam): ceia queimada e briga por Lula e Bolsonaro
 origem=Telegram msg 1113
 modelo=reacao
+agendado=2026-12-25T20:30 | postador direto (agenda_direta, TRIAL_REEL + YouTube Karam)
