@@ -1,0 +1,7 @@
+mulher_esconde	woman hiding money cash secretly
+mulher_bolsa	woman putting cash in purse
+homem_carteira	man hiding money wallet secret
+geladeira	broken refrigerator kitchen
+lata_dinheiro	money in tin can savings jar cash
+mulher_escuro	worried woman in dark room
+mulher_maos	woman hands counting money

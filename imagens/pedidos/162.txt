@@ -1,0 +1,7 @@
+banco_frente	empty front passenger seat car interior
+esposa_bracos	wife arms crossed serious
+alianca_quebrada	broken wedding ring
+porta_carro	closing car door
+dois_carro	man and woman inside car night
+celular_mensagem	texting smartphone at night
+carona_rua	woman getting into car street
