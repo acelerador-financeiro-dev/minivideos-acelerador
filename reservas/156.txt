@@ -1,6 +1,7 @@
 numero=156
 pedido=2026-12-24
-status=editando
-tema=reflexivo (pedido a2889), edição Minimalista
+status=entregue
+tema=reflexivo: o amigo que some no aperto pode ser você (pedido a2889)
 modelo=minimalista
 origem=Telegram msg 2889 (pedido a2889)
+agendado=2026-12-25T18:00 | postador direto (agenda_direta)
