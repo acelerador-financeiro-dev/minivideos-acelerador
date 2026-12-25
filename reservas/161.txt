@@ -1,5 +1,8 @@
 numero=161
 pedido=2026-12-25
-status=editando
-tema=(a definir pela fala)
+status=entregue
+agendado=2026-12-25T12:30 | postador direto (agenda_direta a2955)
+tema=reflexivo/opinião: mulher casada pode ter dinheiro escondido do marido? (e o homem também não); casa = comércio pequeno, geladeira parcelada com dinheiro na lata; Provérbios; CTA pergunta nos comentários
+modelo=imagens
 origem=Telegram msg 2955 (pedido a2955)
+som=veio abafado (2-3 kHz ~10 dB abaixo): recuperação suave (+8 dB 2,4 kHz, +6 dB 4,5 kHz), aprovada na medição
