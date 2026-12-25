@@ -1,6 +1,7 @@
 numero=158
 pedido=2026-12-24
-status=editando
-tema=pedido a3001, vídeo 1 (msg 3001), edição Imagens
+status=entregue
+agendado=2026-12-28T07:00 | postador direto
+tema=reflexivo: homem casado dando carona pra colega/amiga pode? José do Egito (msg 3001)
 modelo=imagens
 origem=Telegram msg 3001 (pedido a3001)

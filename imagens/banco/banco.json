@@ -4469,15 +4469,434 @@
 "licenca": "Pixabay Content License",
 "pagina": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/"
 },
-{"arquivo": "150_aeroporto_b.jpg", "ideia": "aeroporto, passageiros em silhueta (150 milha)", "banco": "Pixabay", "autor": "ClickerHappy", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/airport-terminal-man-travel-1822133/"},
-{"arquivo": "150_aviao_a.jpg", "ideia": "avião pequeno no céu (150 milha)", "banco": "Pixabay", "autor": "schauhi", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/flyer-flying-aircraft-sky-5430378/"},
-{"arquivo": "150_banco_predio_a.jpg", "ideia": "prédio de banco (150 milha)", "banco": "Pixabay", "autor": "hslergr1", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/national-bank-swiss-national-bank-371288/"},
-{"arquivo": "150_coracao_b.jpg", "ideia": "mãos com corações, emoção (150 milha)", "banco": "Pixabay", "autor": "geralt", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/hands-heart-separation-love-puzzle-1820675/"},
-{"arquivo": "150_livre_a.jpg", "ideia": "homem livre de braços abertos no pôr do sol (150 milha)", "banco": "Pixabay", "autor": "Pexels", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/man-silhouette-beach-sunset-dusk-1835195/"},
-{"arquivo": "150_notebook_aula_c.jpg", "ideia": "curso online no notebook (150 milha)", "banco": "Pixabay", "autor": "konkapo", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/online-learning-e-learning-10207405/"},
-{"arquivo": "150_palestra_b.jpg", "ideia": "sala de aula, palestra, treinamento (150 milha)", "banco": "Pixabay", "autor": "LeeJeongSoo", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/lecture-instructor-lecture-room-3986809/"},
-{"arquivo": "150_passaporte_a.jpg", "ideia": "passaporte e cartão de embarque no aeroporto (150 milha)", "banco": "Pixabay", "autor": "JoshuaWoroniecki", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/merry-christmas-boarding-pass-travel-5219496/"},
-{"arquivo": "150_pensando_b.jpg", "ideia": "homem pensando no escritório (150 milha)", "banco": "Pixabay", "autor": "sarahblocks", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/thinking-business-work-man-7407597/"},
-{"arquivo": "150_pix_celular_c.jpg", "ideia": "QR code na tela, pagar com Pix (150 milha)", "banco": "Pixabay", "autor": "geralt", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/qr-code-quick-response-code-to-scan-1903447/"},
-{"arquivo": "150_plateia_c.jpg", "ideia": "multidão com mãos para cima (150 milha)", "banco": "Pixabay", "autor": "Activedia", "licenca": "Pixabay Content License", "pagina": "https://pixabay.com/photos/crowd-concert-music-festival-party-1056764/"}
+{
+"arquivo": "150_aeroporto_b.jpg",
+"ideia": "aeroporto, passageiros em silhueta (150 milha)",
+"banco": "Pixabay",
+"autor": "ClickerHappy",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/airport-terminal-man-travel-1822133/"
+},
+{
+"arquivo": "150_aviao_a.jpg",
+"ideia": "avião pequeno no céu (150 milha)",
+"banco": "Pixabay",
+"autor": "schauhi",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/flyer-flying-aircraft-sky-5430378/"
+},
+{
+"arquivo": "150_banco_predio_a.jpg",
+"ideia": "prédio de banco (150 milha)",
+"banco": "Pixabay",
+"autor": "hslergr1",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/national-bank-swiss-national-bank-371288/"
+},
+{
+"arquivo": "150_coracao_b.jpg",
+"ideia": "mãos com corações, emoção (150 milha)",
+"banco": "Pixabay",
+"autor": "geralt",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/hands-heart-separation-love-puzzle-1820675/"
+},
+{
+"arquivo": "150_livre_a.jpg",
+"ideia": "homem livre de braços abertos no pôr do sol (150 milha)",
+"banco": "Pixabay",
+"autor": "Pexels",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/man-silhouette-beach-sunset-dusk-1835195/"
+},
+{
+"arquivo": "150_notebook_aula_c.jpg",
+"ideia": "curso online no notebook (150 milha)",
+"banco": "Pixabay",
+"autor": "konkapo",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/online-learning-e-learning-10207405/"
+},
+{
+"arquivo": "150_palestra_b.jpg",
+"ideia": "sala de aula, palestra, treinamento (150 milha)",
+"banco": "Pixabay",
+"autor": "LeeJeongSoo",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/lecture-instructor-lecture-room-3986809/"
+},
+{
+"arquivo": "150_passaporte_a.jpg",
+"ideia": "passaporte e cartão de embarque no aeroporto (150 milha)",
+"banco": "Pixabay",
+"autor": "JoshuaWoroniecki",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/merry-christmas-boarding-pass-travel-5219496/"
+},
+{
+"arquivo": "150_pensando_b.jpg",
+"ideia": "homem pensando no escritório (150 milha)",
+"banco": "Pixabay",
+"autor": "sarahblocks",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/thinking-business-work-man-7407597/"
+},
+{
+"arquivo": "150_pix_celular_c.jpg",
+"ideia": "QR code na tela, pagar com Pix (150 milha)",
+"banco": "Pixabay",
+"autor": "geralt",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/qr-code-quick-response-code-to-scan-1903447/"
+},
+{
+"arquivo": "150_plateia_c.jpg",
+"ideia": "multidão com mãos para cima (150 milha)",
+"banco": "Pixabay",
+"autor": "Activedia",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/crowd-concert-music-festival-party-1056764/"
+},
+{
+"arquivo": "158_alianca_a.jpg",
+"ideia": "wedding ring hand",
+"banco": "Pixabay",
+"autor": "Pexels",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/bride-couple-groom-hands-1837148/",
+"video": "158"
+},
+{
+"arquivo": "158_amigos_rindo_a.jpg",
+"ideia": "man and woman coworkers laughing",
+"banco": "Pixabay",
+"autor": "Pexels",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/couple-happy-laughing-lovers-man-1838940/",
+"video": "158"
+},
+{
+"arquivo": "158_chuva_carro_a.jpg",
+"ideia": "rain on car windshield",
+"banco": "Pixabay",
+"autor": "alekseiap199232",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/lada-fret-auto-lada-granta-avto-4547049/",
+"video": "158"
+},
+{
+"arquivo": "158_chuva_carro_b.jpg",
+"ideia": "rain on car windshield",
+"banco": "Pixabay",
+"autor": "AveCalvar",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/windshield-rain-glass-surface-5366584/",
+"video": "158"
+},
+{
+"arquivo": "158_conversa_carro_b.jpg",
+"ideia": "couple talking inside car",
+"banco": "Pixabay",
+"autor": "2704056",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/people-talking-father-mr-man-1876726/",
+"video": "158"
+},
+{
+"arquivo": "158_esposa_sozinha_c.jpg",
+"ideia": "sad wife alone at home window",
+"banco": "Pixabay",
+"autor": "sasint",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/girl-sitting-jetty-docks-boardwalk-1822702/",
+"video": "158"
+},
+{
+"arquivo": "158_homem_correndo_b.jpg",
+"ideia": "man running away fast",
+"banco": "Pixabay",
+"autor": "wal_172619_II",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/man-runner-running-sport-fitness-8293794/",
+"video": "158"
+},
+{
+"arquivo": "158_homem_correndo_c.jpg",
+"ideia": "man running away fast",
+"banco": "Pixabay",
+"autor": "12019",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/landscape-mountains-sky-clouds-man-78058/",
+"video": "158"
+},
+{
+"arquivo": "158_homem_dirigindo_a.jpg",
+"ideia": "man driving car hands steering wheel",
+"banco": "Pixabay",
+"autor": "Jace",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/driving-car-person-behind-the-wheel-22959/",
+"video": "158"
+},
+{
+"arquivo": "158_homem_dirigindo_c.jpg",
+"ideia": "man driving car hands steering wheel",
+"banco": "Pixabay",
+"autor": "roro93380",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/car-man-vehicle-automobile-driver-7614510/",
+"video": "158"
+},
+{
+"arquivo": "158_homem_espelho_b.jpg",
+"ideia": "man looking at mirror",
+"banco": "Pixabay",
+"autor": "9727830",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/lover-young-people-adult-male-3629910/",
+"video": "158"
+},
+{
+"arquivo": "158_mulher_carona_c.jpg",
+"ideia": "woman passenger seat car smiling",
+"banco": "Pixabay",
+"autor": "Pexels",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/automotive-car-dashboard-driver-1866521/",
+"video": "158"
+},
+{
+"arquivo": "158_mulher_esperando_a.jpg",
+"ideia": "woman waiting on sidewalk street",
+"banco": "Pixabay",
+"autor": "Surprising_Media",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/woman-red-dress-phone-purse-bag-6576618/",
+"video": "158"
+},
+{
+"arquivo": "158_placa_pare_b.jpg",
+"ideia": "stop sign road",
+"banco": "Pixabay",
+"autor": "inproperstyle",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/stop-sign-traffic-signs-red-3437300/",
+"video": "158"
+},
+{
+"arquivo": "158_placa_pare_c.jpg",
+"ideia": "stop sign road",
+"banco": "Pixabay",
+"autor": "geralt",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/businessman-mockup-stop-sign-board-3964425/",
+"video": "158"
+},
+{
+"arquivo": "158_proibido_a.jpg",
+"ideia": "prohibition sign red circle",
+"banco": "Pixabay",
+"autor": "geralt",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/traffic-sign-empty-sign-a-notice-2720533/",
+"video": "158"
+},
+{
+"arquivo": "158_roupa_chao_b.jpg",
+"ideia": "clothes on the floor",
+"banco": "Pixabay",
+"autor": "Pexels",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/clothes-clothing-fashion-store-1839935/",
+"video": "158"
+},
+{
+"arquivo": "158_tentacao_b.jpg",
+"ideia": "temptation apple hand",
+"banco": "Pixabay",
+"autor": "lukaszdylka",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/apple-hand-black-background-464182/",
+"video": "158"
+},
+{
+"arquivo": "159_chefe_bravo_b.jpg",
+"ideia": "angry boss office shouting",
+"banco": "Pixabay",
+"autor": "RobinHiggins",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/crazy-irate-angry-mad-upset-3126441/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_birra_a.jpg",
+"ideia": "child tantrum crying",
+"banco": "Pixabay",
+"autor": "amarpreet25",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/crying-baby-child-newborn-boy-2408618/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_birra_c.jpg",
+"ideia": "child tantrum crying",
+"banco": "Pixabay",
+"autor": "20252177",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/girl-crying-desk-portrait-kid-6307424/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_chorando2_c.jpg",
+"ideia": "little boy crying tears",
+"banco": "Pixabay",
+"autor": "Anemone123",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/woman-sad-portrait-crying-2048905/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_chorando_a.jpg",
+"ideia": "toddler crying supermarket",
+"banco": "Pixabay",
+"autor": "Myriams-Fotos",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/childrens-eyes-eyes-blue-eyes-1914519/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_chorando_b.jpg",
+"ideia": "toddler crying supermarket",
+"banco": "Pixabay",
+"autor": "Sunriseforever",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/family-shopping-center-purchase-2923690/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_doce_c.jpg",
+"ideia": "child candy supermarket checkout",
+"banco": "Pixabay",
+"autor": "ymyphoto",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/child-girl-daughter-eat-childhood-7279091/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_feliz_brinquedo_a.jpg",
+"ideia": "happy child new toy",
+"banco": "Pixabay",
+"autor": "Sunriseforever",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/child-shop-shopping-center-holiday-2936975/",
+"video": "159"
+},
+{
+"arquivo": "159_crianca_feliz_brinquedo_b.jpg",
+"ideia": "happy child new toy",
+"banco": "Pixabay",
+"autor": "Sunriseforever",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/child-shop-shopping-center-holiday-2936972/",
+"video": "159"
+},
+{
+"arquivo": "159_jugo_a.jpg",
+"ideia": "arte:oxen yoke plowing",
+"banco": "Pixabay",
+"autor": "Creatorza",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/illustrations/mountains-landscape-wagon-oxen-10332728/",
+"video": "159"
+},
+{
+"arquivo": "159_jugo_c.jpg",
+"ideia": "arte:oxen yoke plowing",
+"banco": "Pixabay",
+"autor": "Vizetelly",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/illustrations/farmer-work-horse-farming-plough-6952360/",
+"video": "159"
+},
+{
+"arquivo": "159_lanche_c.jpg",
+"ideia": "child eating hamburger",
+"banco": "Pixabay",
+"autor": "niekverlaan",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/hamburger-snack-burger-gourmet-494706/",
+"video": "159"
+},
+{
+"arquivo": "159_mochila_crianca_a.jpg",
+"ideia": "child carrying backpack",
+"banco": "Pixabay",
+"autor": "ignartonosbg",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/father-son-family-love-vacation-7931343/",
+"video": "159"
+},
+{
+"arquivo": "159_pai_abraco_c.jpg",
+"ideia": "father hugging son",
+"banco": "Pixabay",
+"autor": "ottawagraphics",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/father-son-love-travel-bonding-6916211/",
+"video": "159"
+},
+{
+"arquivo": "159_pai_ensinando_a.jpg",
+"ideia": "father teaching son",
+"banco": "Pixabay",
+"autor": "Pexels",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/bonding-boy-children-enjoyment-1868513/",
+"video": "159"
+},
+{
+"arquivo": "159_pai_ensinando_c.jpg",
+"ideia": "father teaching son",
+"banco": "Pixabay",
+"autor": "4144132",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/father-and-son-walking-railway-2258681/",
+"video": "159"
+},
+{
+"arquivo": "159_pai_triste_a.jpg",
+"ideia": "sad father thinking",
+"banco": "Pixabay",
+"autor": "Peggy_Marco",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/desperate-think-stressed-out-5011953/",
+"video": "159"
+},
+{
+"arquivo": "159_pancada_b.jpg",
+"ideia": "boxing punch glove",
+"banco": "Pixabay",
+"autor": "WikiImages",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/boxing-sport-boxing-match-athletes-62867/",
+"video": "159"
+},
+{
+"arquivo": "159_parque_a.jpg",
+"ideia": "child playground park",
+"banco": "Pixabay",
+"autor": "ClickerHappy",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/girl-swing-rocking-autumn-fall-996635/",
+"video": "159"
+},
+{
+"arquivo": "159_peso_adulto_b.jpg",
+"ideia": "man carrying heavy load",
+"banco": "Pixabay",
+"autor": "dhatchina",
+"licenca": "Pixabay Content License",
+"pagina": "https://pixabay.com/photos/man-carrying-sack-sack-on-head-10559116/",
+"video": "159"
+}
 ]
