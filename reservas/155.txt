@@ -1,0 +1,5 @@
+numero=155
+pedido=2026-12-24
+status=editando
+tema=vídeo do pedido a2993 (msg 2993), sem instrução
+origem=Telegram msg 2993 (pedido a2993)
