@@ -1,6 +1,0 @@
-numero=156
-pedido=2026-12-24
-status=editando
-tema=reflexivo 2 do pedido a2877 (msg 2878)
-modelo=minimalista
-origem=Telegram msg 2878 (pedido a2877)
