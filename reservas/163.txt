@@ -1,6 +1,7 @@
 numero=163
 pedido=2026-12-25
-status=editando
-tema=reflexivo (msg 2948, pedido a2948)
+status=entregue
+agendado=2026-12-31T07:00 | postador direto
+tema=reflexivo: mulher briguenta, ele trabalhava até 22h pra não voltar pra casa (msg 2948, pedido a2948), acelerado 1,15x a pedido dele
 modelo=minimalista
 origem=Telegram msg 2948 (pedido a2948)
