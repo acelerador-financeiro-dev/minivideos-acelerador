@@ -1,5 +1,0 @@
-numero=166
-pedido=2026-12-25
-status=editando
-tema=(a definir pela fala)
-origem=Telegram msg 3002 (pedido a3001)
