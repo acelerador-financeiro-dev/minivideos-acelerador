@@ -1,6 +1,7 @@
 numero=175
 pedido=2026-12-25
-status=entregue
+status=postado
+agendado=2026-12-25T16:30 | postador direto | IG https://www.instagram.com/reel/DhYiRdoooKu/ | YT https://www.youtube.com/shorts/Yzt-djN4Ty4
 tema=React de Natal: briga na ceia por Lula e Bolsonaro (g1 ceia queimada)
 modelo=reacao
 origem=Telegram msg 3426 (pedido a3426)
