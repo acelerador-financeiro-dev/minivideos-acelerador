@@ -1,5 +1,8 @@
 numero=162
 pedido=2026-12-25
-status=editando
-tema=(a definir pela fala)
+status=entregue
+agendado=2026-12-25T19:30 | postador direto (agenda_direta a2955)
+tema=reflexivo: homem casado pode dar carona pra outra mulher? o banco da frente tem dona; teste da ligação; outra gravação do tema do 158 (não é o mesmo take); trecho "encosta o carro" cortado a pedido dele na gravação
+modelo=imagens
 origem=Telegram msg 2957 (pedido a2955)
+som=veio abafado (2-3 kHz ~10 dB abaixo): recuperação suave (+8 dB 2,4 kHz, +6 dB 4,5 kHz), aprovada na medição
