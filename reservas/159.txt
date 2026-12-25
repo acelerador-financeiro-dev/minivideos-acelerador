@@ -1,7 +1,7 @@
 numero=159
 pedido=2026-12-24
 status=entregue
-agendado=2026-12-27T07:00 | postador direto (domingo, pedido no áudio 3003)
+agendado=2026-12-27T18:00 | postador direto (domingo, pedido no áudio 3003; 07h já tinha o 161)
 tema=reflexivo: filho chorando no mercado, o não do pai x o não do mundo, Lamentações 3:27 (msg 3002)
 modelo=imagens
 origem=Telegram msg 3002 (pedido a3001)
