@@ -1,6 +1,7 @@
 numero=151
 pedido=2026-12-24
-status=editando
-tema=reflexivo (vídeo grande, msg 2877)
+status=entregue
+tema=O dinheiro é a maior prova de amor (reflexivo, msg 2877)
 modelo=minimalista
 origem=Telegram msg 2877 (pedido a2877)
+agendado=2026-12-26T07:00 | agenda_direta

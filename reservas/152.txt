@@ -1,6 +1,7 @@
 numero=152
 pedido=2026-12-24
-status=editando
-tema=reflexivo (vídeo menor, msg 2878)
+status=entregue
+tema=Quer saber se alguém te ama? Fala de dinheiro (reflexivo, msg 2878)
 modelo=minimalista
 origem=Telegram msg 2878 (pedido a2877)
+agendado=2026-12-29T07:00 | agenda_direta
