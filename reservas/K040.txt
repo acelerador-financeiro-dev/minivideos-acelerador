@@ -1,0 +1,6 @@
+numero=K040
+pedido=2026-12-25
+status=editando
+tema=react de Natal (pedido k1113)
+origem=Telegram msg 1113
+modelo=reacao
