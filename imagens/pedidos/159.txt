@@ -1,0 +1,19 @@
+crianca_chorando	toddler crying supermarket
+crianca_doce	child candy supermarket checkout
+crianca_birra	child tantrum crying
+crianca_birra2	child tantrum floor parent
+crianca_chorando2	little boy crying tears
+pai_triste	sad father thinking
+dar_brinquedo	parent giving toy to child
+crianca_feliz_brinquedo	happy child new toy
+chefe_bravo	angry boss office shouting
+pai_abraco	father hugging son
+pancada	boxing punch glove
+crianca_pequena	five year old boy portrait
+mudanca_caixas	moving boxes young man
+jugo	arte:oxen yoke plowing
+mochila_crianca	child carrying backpack
+peso_adulto	man carrying heavy load
+lanche	child eating hamburger
+parque	child playground park
+pai_ensinando	father teaching son
