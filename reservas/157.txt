@@ -1,6 +1,6 @@
 numero=157
 pedido=2026-12-24
-status=editando
-tema=reflexivo (pedido a2906), edição Minimalista
+status=cancelado
+tema=duplicado: o vídeo do pedido a2906 é o Dia 9 do Karam (K038), mesmo take; número 157 não usado
 modelo=minimalista
 origem=Telegram msg 2906 (pedido a2906)
