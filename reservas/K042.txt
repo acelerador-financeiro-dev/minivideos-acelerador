@@ -1,0 +1,6 @@
+numero=K042
+pedido=2026-12-25
+status=editando
+tema=React de Natal (Karam)
+origem=Telegram msg 1113
+modelo=reacao
