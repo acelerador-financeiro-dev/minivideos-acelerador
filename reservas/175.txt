@@ -1,0 +1,6 @@
+numero=175
+pedido=2026-12-25
+status=editando
+tema=React de Natal (a definir pela fala)
+modelo=reacao
+origem=Telegram msg 3426 (pedido a3426)
