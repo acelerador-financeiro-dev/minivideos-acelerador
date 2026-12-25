@@ -1,6 +1,6 @@
 numero=K042
 pedido=2026-12-25
-status=editando
-tema=React de Natal (Karam)
+status=entregue
+tema=React de Natal (Karam): ceia queimada e briga por Lula e Bolsonaro
 origem=Telegram msg 1113
 modelo=reacao
