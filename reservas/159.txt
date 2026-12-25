@@ -1,0 +1,6 @@
+numero=159
+pedido=2026-12-24
+status=editando
+tema=pedido a3001, vídeo 2 (msg 3002), edição Imagens
+modelo=imagens
+origem=Telegram msg 3002 (pedido a3001)
