@@ -1,0 +1,6 @@
+numero=155
+pedido=2026-12-24
+status=editando
+tema=reflexivo 1 do pedido a2877 (msg 2877)
+modelo=minimalista
+origem=Telegram msg 2877 (pedido a2877)
