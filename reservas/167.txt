@@ -1,0 +1,5 @@
+numero=167
+pedido=2026-12-25
+status=editando
+tema=(a definir pela fala) msg 3056
+origem=Telegram msg 3056 (pedido a3056)
