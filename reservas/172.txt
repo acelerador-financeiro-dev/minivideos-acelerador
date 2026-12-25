@@ -1,6 +1,7 @@
 numero=172
 pedido=2026-12-25
-status=entregue
+status=agendado
+agendado=2026-12-27T18:00 | postador direto (agenda_direta a3415)
 tema=React Lula e as bets (pronunciamento de Natal): eu ia detonar o Lula até ele falar isso
 modelo=reacao
 origem=Telegram msg 3415 (pedido a3415)
