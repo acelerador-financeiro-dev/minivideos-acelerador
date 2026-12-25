@@ -4,4 +4,4 @@ status=entregue
 tema=Série das milhas: quem mais ganha com milha é quem vende curso (msg 2928, pedido a2927)
 modelo=imagens
 origem=Telegram msg 2928 (pedido a2927)
-agendado=2026-12-28T16:30 | postador direto (agenda_direta)
+agendado=2027-01-04T16:30 | postador direto (agenda_direta); 28/12 16h30 já era do 160 (1º da série)
