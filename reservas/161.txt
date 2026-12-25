@@ -1,0 +1,5 @@
+numero=161
+pedido=2026-12-25
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 2955 (pedido a2955)
