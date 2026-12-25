@@ -1,5 +1,7 @@
 numero=155
 pedido=2026-12-24
-status=editando
-tema=vídeo do pedido a2993 (msg 2993), sem instrução
+status=entregue
+agendado=2027-01-18T16:30 | postador direto (série das milhas, segunda 16h30)
+tema=série das milhas: a viagem de graça com milha pode sair a mais cara (msg 2993); CTA ACELERADOR (lista do Clube)
+modelo=imagens
 origem=Telegram msg 2993 (pedido a2993)
