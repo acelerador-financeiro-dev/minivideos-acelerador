@@ -1,0 +1,5 @@
+numero=160
+pedido=2026-12-24
+status=editando
+tema=pedido a2917, milhas (série de 4 variações, 1ª), segunda 16h30
+origem=Telegram msg 2917 (pedido a2917)
