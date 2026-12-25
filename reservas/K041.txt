@@ -1,6 +1,6 @@
 numero=K041
 pedido=2026-12-25
-status=editando
-tema=React de Natal (Karam)
+status=entregue
+tema=React de Natal (Karam): menino da paçoca criticado por trabalhar aos 16
 modelo=reacao
 origem=Telegram msg 1109 (pedido k1109)
