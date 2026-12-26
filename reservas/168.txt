@@ -1,6 +1,7 @@
 numero=168
 pedido=2026-12-25
-status=editando
+status=entregue
+agendado=2026-12-29T11:00 | postador direto (agenda_direta a3056)
 tema=Cê sabe quanto seu parceiro ganha? Serasa 45%, conta rachada, 1% x 8% do cheque especial, reunião mensal de 30 min
 modelo=motion
 origem=Telegram msg 3057 (pedido a3056)

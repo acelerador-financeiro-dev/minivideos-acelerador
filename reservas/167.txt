@@ -1,7 +1,7 @@
 numero=167
 pedido=2026-12-25
 status=entregue
-agendado=2026-12-31T07:00 | postador direto (agenda_direta a3056)
+agendado=2027-01-02T07:00 | postador direto (agenda_direta a3056)
 tema=Casal que esconde a senha do celular um do outro (uma só carne, transparência, desafio)
 modelo=minimalista
 origem=Telegram msg 3056 (pedido a3056)

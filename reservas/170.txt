@@ -1,6 +1,7 @@
 numero=170
 pedido=2026-12-25
-status=editando
+status=entregue
+agendado=2026-12-27T11:00 | postador direto (agenda_direta a3056)
 tema=Conta separada no casamento é coisa de perdedor (caso da consultoria, casa dividida, 3 passos: tudo na mesa, caixa único, valor livre igual)
 modelo=imagens
 origem=Telegram msg 3059 (pedido a3056)
