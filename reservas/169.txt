@@ -1,6 +1,7 @@
 numero=169
 pedido=2026-12-25
-status=editando
+status=entregue
+agendado=2027-01-02T07:00 | postador direto (agenda_direta a3056)
 tema=Esconder só apareceu depois do erro (Adão e Eva, sócio que esconde a senha, melhor dois do que um)
 modelo=minimalista
 origem=Telegram msg 3058 (pedido a3056)
