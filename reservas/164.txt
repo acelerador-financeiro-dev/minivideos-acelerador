@@ -1,7 +1,7 @@
 numero=164
 pedido=2026-12-25
 status=entregue
-agendado=2026-12-28T07:00 | postador direto
+agendado=2027-01-01T07:00 | postador direto
 tema=reflexivo: a mãe pode deixar o filho passar vontade (msg 2949, pedido a2948)
 modelo=minimalista
 origem=Telegram msg 2949 (pedido a2948)
