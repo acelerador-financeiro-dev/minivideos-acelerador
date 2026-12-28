@@ -1,0 +1,35 @@
+177_familia	family portrait parents adult sons living room
+177_filho_ajuda	young man helping mother at home
+177_filho_preguica	lazy young man lying on couch phone
+177_mae_filho	mother hugging adult son
+177_filho_medico	son accompanying elderly mother doctor
+177_chuveiro	man repairing shower head bathroom
+177_dinheiro	hand giving money cash family
+177_mae_duvida	mature woman thinking doubtful
+177_telefone_noite	phone ringing at night dark bedroom
+177_acordado	man woken up answering phone at night bed
+177_dormindo	young man sleeping peacefully bed
+177_videogame	young man playing video game couch
+177_discussao	family argument living room
+177_mae_defende	mother protecting son
+177_jovem_sofa	bored young man sitting on sofa
+177_calendario	calendar pages time passing
+177_mae_brava	angry mature woman on phone
+177_lavando_copo	young man washing glass kitchen sink
+177_foto_celular	taking photo with smartphone
+177_grupo_celular	smartphone messaging app chat
+177_carregando	man carrying heavy load on back
+177_sozinho	man sitting alone thinking window
+177_relogio	wall clock home night
+177_prodigo_volta	arte:return of the prodigal son rembrandt
+177_prodigo_parte	arte:prodigal son leaving home painting
+177_prodigo_gasta	arte:prodigal son wasting his inheritance painting
+177_irmao_campo	arte:farmer working field painting
+177_festa	arte:feast banquet painting
+177_pai_filho	elderly father and adult son talking
+177_pai_dois	father with two sons
+177_pais_idosos	elderly couple parents home
+177_idosa_telefone	elderly woman smiling phone call
+177_abraco	mother hugging son gratitude
+177_irmaos	two brothers together
+177_obrigado	thank you note handwritten
