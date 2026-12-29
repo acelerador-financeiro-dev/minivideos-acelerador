@@ -1,0 +1,6 @@
+numero=198
+pedido=2026-12-29
+status=editando
+tema=Reedição do 102 Mãe boazinha, com OUTRO COMEÇO (plano /root/videos/reedicao-20261229/plano.md)
+origem=Telegram msg 1332 (pedido a9901, reedição dos 2 virais)
+modelo=reacao
