@@ -1,6 +1,7 @@
 numero=183
 pedido=2026-12-29
-status=editando
+status=agendado
+agendado=2027-01-03T07:00 | postador direto (agenda_direta a3843)
 tema=Reflexivo casamento: o dia mais perigoso é quando a mulher para de reclamar (Provérbios 21:9; o sábio x o ímpio) · CTA qual dos dois é você
 modelo=minimalista
 origem=Telegram msg 3845 (pedido a3843)

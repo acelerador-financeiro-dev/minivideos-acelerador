@@ -1,6 +1,7 @@
 numero=182
 pedido=2026-12-29
-status=editando
+status=agendado
+agendado=2027-01-02T12:00 | postador direto (agenda_direta a3843)
 tema=Reflexivo casamento: homem acomodado faz a mulher virar briguenta (conta do dia 10; 1 Timóteo 5:8) · CTA marca/manda pra quem precisa
 modelo=imagens
 origem=Telegram msg 3844 (pedido a3843)

@@ -1,6 +1,7 @@
 numero=181
 pedido=2026-12-29
-status=editando
+status=agendado
+agendado=2027-01-02T07:00 | postador direto (agenda_direta a3843)
 tema=Reflexivo casamento com conta: mulher que deixa o marido pobre e chama de autoestima (R$ 3 mil/mês = R$ 36 mil/ano, R$ 360 mil em 10 anos; Provérbios 14:1) · CTA segue o perfil
 modelo=motion
 origem=Telegram msg 3843 (pedido a3843)
