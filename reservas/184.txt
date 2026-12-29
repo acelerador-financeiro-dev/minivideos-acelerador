@@ -1,5 +1,6 @@
 numero=184
 pedido=2026-12-29
 status=editando
-tema=(a definir pela fala)
+tema=Reflexivo casamento com conta: a frase mais cara é 'depois eu vejo' (R$ 150/mês = R$ 1.800/ano; R$ 1.500 = R$ 18 mil/ano, R$ 180 mil em 10; Provérbios 6:10-11) · CTA comenta CASAL (checklist)
+modelo=motion
 origem=Telegram msg 3846 (pedido a3843)

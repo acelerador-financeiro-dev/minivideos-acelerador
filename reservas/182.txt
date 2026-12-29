@@ -1,5 +1,6 @@
 numero=182
 pedido=2026-12-29
 status=editando
-tema=(a definir pela fala)
+tema=Reflexivo casamento: homem acomodado faz a mulher virar briguenta (conta do dia 10; 1 Timóteo 5:8) · CTA marca/manda pra quem precisa
+modelo=imagens
 origem=Telegram msg 3844 (pedido a3843)
