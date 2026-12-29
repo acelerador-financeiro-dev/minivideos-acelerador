@@ -1,5 +1,7 @@
 numero=192
 pedido=2026-12-29
-status=editando
-tema=Reflexivo (4K, msg 3940)
+status=entregue
+agendado=2027-01-03T19:00 | postador direto
+tema=Reflexivo: Pix escondido pra mãe faz ele odiar a sogra (4K, msg 3940)
+modelo=imagens
 origem=Telegram msg 3940 (pedido a3940)
