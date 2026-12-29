@@ -1,0 +1,5 @@
+numero=186
+pedido=2026-12-29
+status=editando
+tema=Reflexivo: pai que desfaz o não (4K, IMG_8590)
+origem=Telegram msg 3924 (pedido a3924)

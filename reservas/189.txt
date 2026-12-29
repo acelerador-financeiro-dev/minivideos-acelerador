@@ -1,0 +1,5 @@
+numero=189
+pedido=2026-12-29
+status=editando
+tema=Reflexivo: neto que vive da aposentadoria (4K, IMG_8595)
+origem=Telegram msg 3927 (pedido a3924)
