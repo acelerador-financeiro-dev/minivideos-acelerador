@@ -1,5 +1,6 @@
 numero=180
 pedido=2026-12-28
-status=editando
-tema=(a definir pela fala)
+status=entregue
+tema=Reflexivo família: mãe que desfaz o não do pai cria filho caro (o não de um é o não dos dois; Marcos 3:25; caixa mais fraco → cartão, limite, agiota) · CTA compartilhar
+modelo=minimalista
 origem=Telegram msg 3827 (pedido a3827)
