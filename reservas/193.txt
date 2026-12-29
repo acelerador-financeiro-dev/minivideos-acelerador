@@ -1,0 +1,5 @@
+numero=193
+pedido=2026-12-29
+status=editando
+tema=Reflexivo (4K, msg 3941)
+origem=Telegram msg 3941 (pedido a3940)

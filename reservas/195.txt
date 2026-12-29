@@ -1,0 +1,5 @@
+numero=195
+pedido=2026-12-29
+status=editando
+tema=Reflexivo (4K, msg 3946)
+origem=Telegram msg 3946 (pedido a3940)
