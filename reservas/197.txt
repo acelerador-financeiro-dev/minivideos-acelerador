@@ -1,6 +1,9 @@
 numero=197
 pedido=2026-12-29
-status=editando
+status=entregue
 tema=Reedição do 102 Mãe boazinha, versão CURTA (plano /root/videos/reedicao-20261229/plano.md)
 origem=Telegram msg 1332 (pedido a9901, reedição dos 2 virais)
 modelo=reacao
+video=https://github.com/acelerador-financeiro-dev/minivideos-acelerador/releases/download/v197/197_Mae_Boazinha_Curta.mp4
+duracao=28,6 s · cena do copo (do v102) por baixo da frase 2, tela dividida · juiz ok
+agenda=NÃO AGENDAR: esperando o OK do Karam
