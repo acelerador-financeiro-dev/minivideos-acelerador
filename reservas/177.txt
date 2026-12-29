@@ -1,6 +1,7 @@
 numero=177
 pedido=2026-12-28
-status=editando
+status=entregue
+agendado=(sem agenda: Karam monta o calendário junto depois do lote de 28/12)
 tema=Reflexivo família: o filho que resolve tudo também cansa (filho pródigo, irmão que ficou; liga e agradece) · CTA compartilhar
 modelo=imagens
 origem=Telegram msg 3792 (pedido a3792)
