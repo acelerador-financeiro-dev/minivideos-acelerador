@@ -1,6 +1,7 @@
 numero=196
 pedido=2026-12-29
-status=editando
-tema=Reflexivo IMG_8589: "Tem pai comprando..."
+status=agendado
+agendado=2027-01-04T19:00 | postador direto (agenda_direta a3882)
+tema=Reflexivo pai comprando a culpa (tênis de R$ 1.200; 1.500/mês = 180 mil em 10 anos; Provérbios 22:6; combinar o não com a esposa e mesada) · CTA segue o perfil
 modelo=minimalista
 origem=Telegram msg 3882 (pedido a3882)
