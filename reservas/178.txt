@@ -1,5 +1,7 @@
 numero=178
 pedido=2026-12-28
-status=editando
-tema=(lote 28/12, 1º vídeo do pedido a3819)
+status=entregue
+agendado=(sem agenda: Karam monta o calendário junto depois do lote de 28/12)
+tema=Reflexivo família: mãe que banca filho de 30 anos cria um dependente (Lamentações 3:27, o amor também fala não) · CTA comentar a idade certa
+modelo=minimalista
 origem=Telegram msg 3819 (pedido a3819)

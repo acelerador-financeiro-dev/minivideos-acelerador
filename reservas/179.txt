@@ -1,5 +1,7 @@
 numero=179
 pedido=2026-12-28
-status=editando
-tema=(lote 28/12, 2º vídeo do pedido a3819)
+status=entregue
+agendado=(sem agenda: Karam monta o calendário junto depois do lote de 28/12)
+tema=Reflexivo família: filho de 30 que chama a mãe de rainha e trata como empregada (Lamentações 3:27; entrega uma conta da casa pra ele) · CTA compartilhar
+modelo=imagens
 origem=Telegram msg 3820 (pedido a3819)
