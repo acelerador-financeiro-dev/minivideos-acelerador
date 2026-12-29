@@ -1,6 +1,7 @@
 numero=191
 pedido=2026-12-29
-status=editando
-tema=React (IMG_8608)
+status=entregue
+tema=React (IMG_8608) dinheiro vai, dinheiro vem
 modelo=reacao
 origem=Telegram msg 3963 (pedido a3962)
+agendado=2026-12-30T16:30 | postador direto

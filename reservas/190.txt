@@ -1,6 +1,7 @@
 numero=190
 pedido=2026-12-29
-status=editando
-tema=React (IMG_8607)
+status=entregue
+tema=React (IMG_8607) escala 5x2, quem paga a folga
 modelo=reacao
 origem=Telegram msg 3962 (pedido a3962)
+agendado=2026-12-29T16:30 | postador direto
