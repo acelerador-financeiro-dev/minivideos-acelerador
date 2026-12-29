@@ -1,6 +1,7 @@
 numero=194
 pedido=2026-12-29
-status=editando
+status=entregue
+agendado=2027-01-02T19:00 | postador direto
 tema=Reflexivo: Escola cara deixa o filho pobre (4K, msg 3942)
 modelo=imagens
 origem=Telegram msg 3942 (pedido a3940)
