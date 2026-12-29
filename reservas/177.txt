@@ -1,6 +1,6 @@
 numero=177
 pedido=2026-12-28
 status=editando
-tema=(a definir pela fala)
+tema=Reflexivo família: o filho que resolve tudo também cansa (filho pródigo, irmão que ficou; liga e agradece) · CTA compartilhar
 modelo=imagens
 origem=Telegram msg 3792 (pedido a3792)

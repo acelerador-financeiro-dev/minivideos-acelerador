@@ -2,5 +2,6 @@ numero=176
 pedido=2026-12-28
 status=entregue
 tema=INSS: sua aposentadoria já foi cortada (idade 65/60 em 2027; corte no valor: média de tudo desde 94, 60% + 2%/ano; 6 mil → 4 mil; 400 mil pra 2 mil/mês) · CTA AULA
+agendado=2026-12-28T21:17 | postador direto (agenda_direta a3769)
 modelo=motion
 origem=Telegram msg 3769 (pedido a3769)
