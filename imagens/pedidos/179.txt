@@ -1,0 +1,36 @@
+179_homem_sofa	adult man lying on couch with smartphone
+179_mae_abraco	adult son hugging mother
+179_mae_limpando	older woman mopping floor house cleaning
+179_dia_maes	mothers day flowers gift
+179_lavando_roupa	woman washing clothes by hand laundry
+179_marmita	lunch box food container rice beans
+179_videogame	adult man playing video game couch
+179_filho_mae_casa	mother and adult son at home kitchen
+179_paga_conta	young man paying bills laptop
+179_cuida_mae	son caring for elderly mother
+179_pare	stop hand gesture
+179_homem_forte	healthy strong young man smiling
+179_bracos	worker strong arms construction
+179_dormindo	young man sleeping late in bed
+179_bolo_30	birthday cake candles number 30
+179_idosa_cansada	tired elderly woman sitting
+179_idosa_descanso	elderly woman relaxing reading garden
+179_idosa_fogao	elderly woman cooking at stove
+179_barbado	bearded man eating at table
+179_idosa_sozinha	elderly woman alone looking window
+179_idosa_medico	elderly woman doctor visit
+179_idosa_papeis	elderly woman paperwork bills
+179_idosa_olhando	elderly woman looking surprised
+179_homem_cama	man lying in bed using phone lazy
+179_jugo	oxen yoke plowing field
+179_carregando	man carrying heavy box
+179_jovem_trabalho	young man working hard workshop
+179_mae_conversa	mother talking seriously with son
+179_entregando_conta	hand giving paper bill
+179_conta_luz	electricity bill light bulb
+179_contrariado	annoyed young man arms crossed
+179_filha_mae	adult daughter with mother
+179_mae_sorrindo	happy elderly mother smiling
+179_tanque	laundry tub washing clothes
+179_ajuda_compras	son carrying groceries for mother
+179_mae_feliz	mother and son hug happy
