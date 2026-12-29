@@ -1,0 +1,5 @@
+numero=179
+pedido=2026-12-28
+status=editando
+tema=(lote 28/12, 2º vídeo do pedido a3819)
+origem=Telegram msg 3820 (pedido a3819)
