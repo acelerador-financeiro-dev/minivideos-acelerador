@@ -1,0 +1,5 @@
+numero=182
+pedido=2026-12-29
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 3844 (pedido a3843)

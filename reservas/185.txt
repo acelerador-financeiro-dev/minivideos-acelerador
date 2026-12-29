@@ -1,0 +1,5 @@
+numero=185
+pedido=2026-12-29
+status=editando
+tema=(a definir pela fala)
+origem=Telegram msg 3859 (pedido a3843)
