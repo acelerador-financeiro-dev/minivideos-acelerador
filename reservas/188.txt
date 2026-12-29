@@ -1,5 +1,7 @@
 numero=188
 pedido=2026-12-29
-status=editando
+status=entregue
 tema=Reflexivo: Pix escondido pra mãe (4K, IMG_8592)
 origem=Telegram msg 3926 (pedido a3924)
+modelo=minimalista
+agendado=2027-01-04T19:00 | postador direto (agenda_direta a3924)
