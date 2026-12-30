@@ -1,6 +1,7 @@
 numero=201
 pedido=2026-12-30
-status=editando
+status=agendado
 tema=Tendência: CNPJ técnico em março, diploma virou castigo (advogado, dentista, psicólogo entram com qualquer valor)
 origem=Telegram msg 4291 (pedido a4287)
 modelo=motion
+agendado=2026-12-30T11:00
