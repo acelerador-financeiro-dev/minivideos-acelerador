@@ -1,6 +1,6 @@
 numero=208
 pedido=2026-12-30
-status=editando
+status=aguardando_trecho
 tema=React: Podpah, ficar rico não resolve (perdedor com 3 mil)
 origem=Telegram msg 4287 (pedido a4287)
 modelo=reacao

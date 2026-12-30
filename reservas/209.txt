@@ -1,6 +1,6 @@
 numero=209
 pedido=2026-12-30
-status=editando
+status=aguardando_trecho
 tema=React: Podpah, dinheiro não conserta pobre (variação)
 origem=Telegram msg 4288 (pedido a4287)
 modelo=reacao

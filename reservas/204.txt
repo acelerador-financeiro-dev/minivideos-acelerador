@@ -1,6 +1,7 @@
 numero=204
 pedido=2026-12-30
-status=editando
+status=agendado
 tema=React: MLB invade supermercado (PERDEDOR INVADE. VENCEDOR VIRA SÓCIO.)
 origem=Telegram msg 4295 (pedido a4287)
 modelo=reacao
+agendado=2027-01-02T16:30

@@ -1,6 +1,6 @@
 numero=210
 pedido=2026-12-30
-status=editando
+status=aguardando_trecho
 tema=React: Pânico, CNPJ técnico e o pedreiro
 origem=Telegram msg 4292 (pedido a4287)
 modelo=reacao
