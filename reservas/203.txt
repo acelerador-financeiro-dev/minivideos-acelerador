@@ -1,6 +1,7 @@
 numero=203
 pedido=2026-12-30
-status=editando
+status=agendado
 tema=React: Lula 'acabamos com as bets' (A BET NÃO ACABOU)
 origem=Telegram msg 4294 (pedido a4287)
 modelo=reacao
+agendado=2027-01-01T16:30
