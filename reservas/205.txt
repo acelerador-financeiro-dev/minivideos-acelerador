@@ -1,0 +1,6 @@
+numero=205
+pedido=2026-12-30
+status=editando
+tema=React: ex-dona de cabaré queima MacBook (E O QUE O PECADO COMPROU?)
+origem=Telegram msg 4293 (pedido a4287)
+modelo=reacao
