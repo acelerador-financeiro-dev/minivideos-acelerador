@@ -1,6 +1,7 @@
 numero=206
 pedido=2026-12-30
-status=editando
+status=agendado
 tema=React: Cida do BBB emprestou pra parente
 origem=Telegram msg 4289 (pedido a4287)
 modelo=reacao
+agendado=2027-01-04T16:30
