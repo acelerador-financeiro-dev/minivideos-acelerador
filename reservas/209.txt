@@ -1,6 +1,7 @@
 numero=209
 pedido=2026-12-30
-status=aguardando_trecho
-tema=React: Podpah, dinheiro não conserta pobre (variação)
-origem=Telegram msg 4288 (pedido a4287)
+status=entregue
+tema=React: Podpah, dinheiro não conserta pobre (dinheiro é lupa)
+origem=Telegram msg 4287 (pedido a4287), terminado no a4310
 modelo=reacao
+agendado=2027-01-09T16:30 | postador direto (agenda_direta a4310)

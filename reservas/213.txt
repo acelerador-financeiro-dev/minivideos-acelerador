@@ -1,6 +1,6 @@
 numero=213
 pedido=2026-12-30
 status=editando
-tema=React (doc semanal 27/12), gravação IMG_8658
+tema=Tendência: Empréstimo no Pix (regras do Banco Central), gravação IMG_8658
 origem=Telegram msg 4313 (pedido a4310)
-modelo=reacao
+modelo=imagens
