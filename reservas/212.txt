@@ -1,0 +1,6 @@
+numero=212
+pedido=2026-12-30
+status=editando
+tema=React (doc semanal 27/12), gravação IMG_8655
+origem=Telegram msg 4311 (pedido a4310)
+modelo=reacao
