@@ -1,6 +1,7 @@
 numero=211
 pedido=2026-12-30
-status=editando
+status=entregue
 tema=React: Lula "me dá o dinheiro que eu pago" (o Lula confessou sem querer), gravação IMG_8656
 origem=Telegram msg 4310 (pedido a4310)
 modelo=reacao
+agendado=2027-01-08T16:30 | postador direto (agenda_direta a4310)
